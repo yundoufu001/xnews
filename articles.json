@@ -1,5 +1,26 @@
 [
  {
+  "id": "burkov-llm-sci-fi-ai-rlvr",
+  "title": "Burkov：大模型变不成科幻 AI，关键在可验证奖励",
+  "dek": "Burkov 认为，大模型变成科幻电影里的 AI 并威胁人类的说法没有根据：数学和写代码之所以突飞猛进，是因为可验证奖励能无限生成合成习题，而创业、法律、医疗等领域既无对错之分，也造不出无限习题。",
+  "author": "Burkov",
+  "date": "2026-11-28"
+ },
+ {
+  "id": "jackclark-machine-hermeneutics",
+  "title": "机器诠释学：当机器的科学快过人的理解",
+  "dek": "Jack Clark 在 Import AI 第 482 期里写了一篇虚构手记：2033 年，机器设计的科学成果必须先由人完整解释才能投入使用，理解机器科学本身成了科学成就的顶点，解释者甚至要走进按机器设计建造的大楼里去体会。",
+  "author": "Jack Clark",
+  "date": "2026-11-27"
+ },
+ {
+  "id": "levelsio-hotel-age-vs-rating",
+  "title": "新酒店评分最高，40 年老店垫底：酒店楼龄与评分的关系",
+  "dek": "levelsio 发现，近五年新建的酒店评分最高，楼龄 40 年时评分跌到最低，110 年后又回升到一个高峰，但始终不及新建酒店。他把数据贴在 Hotelist 的统计页上，也承认建成年代可能才是背后的变量。",
+  "author": "levelsio",
+  "date": "2026-11-28"
+ },
+ {
   "id": "patrickc-humanfish-chess-eval",
   "title": "Patrick Collison 做了一个人类视角的棋局评估条 HumanFish",
   "dek": "Stripe CEO Patrick Collison 在感恩节早晨做了一个小项目 HumanFish：预测棋局结果时把棋手剩余时间、等级分、走法明显程度和后续路径宽窄都算进去，相比电视转播常用的评估条有所改进。项目用 Gemini 4 Neon 花几小时写成，完整代码已公开。",
