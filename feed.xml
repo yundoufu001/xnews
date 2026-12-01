@@ -1,5 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>海外长文 · 中文改写</title><link>/xnews/</link><description>海外优质长文的中文改写，附原文链接。</description>
+<item><title>阿莫代给出 AI 立法五原则，含递归自我改进限速</title><link>/xnews/a/darioamodei-five-principles-ai-legislation.html</link><guid>darioamodei-five-principles-ai-legislation</guid><pubDate>Mon, 30 Nov 2026 13:34:21 +0000</pubDate><description>Anthropic 首席执行官 Dario Amodei 11 月 30 日发帖，介绍《We Must Pace the Frontier》第二部分，提出五项 AI 立法原则，其中包括给递归自我改进设限速，让人类留在 AI 开发回路里。Anthropic 自身已把下一代模型的预训练推迟至少六周，用来提升安全与对齐。</description><content:encoded><![CDATA[<p>Anthropic 首席执行官 Dario Amodei 11 月 30 日发帖，介绍《We Must Pace the Frontier》第二部分。在第一部分里，他主张把 AI 进展放慢到安全能跟上的速度；第二部分给出五项 AI 立法原则。帖子只点名了其中一项：给递归自我改进设限速，目的是让人类留在 AI 开发的回路里。其余四项帖子没有展开，内容在帖子链接的长文里。</p>
+<h2>Anthropic 自己先推迟了下一代模型预训练</h2>
+<p>Amodei 在帖子里还写了 Anthropic 自己采取的一些步骤，希望对别人有用。例子是下一代模型的预训练已推迟至少六周，用来提升安全与对齐水平。</p>
+<h2>这是立法提议，原则还没有变成法律</h2>
+<p>五项原则目前是 Amodei 写在长文里的立法主张。帖子没有说哪项已被采纳，也没有给出立法时间表。</p>
+<h2>对读者来说，看点在限速怎么定</h2>
+<p>递归自我改进限速是帖子里唯一点名的原则，也是整篇帖子最具体的提议。后续看点是长文里五项原则的完整写法，以及立法者会不会接过这个限速思路。</p><h2>原文</h2><p>In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.<br><br>I also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.<br><br>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</p>]]></content:encoded></item>
+<item><title>莫利克：企业用 AI 的最大缺口在多人协作</title><link>/xnews/a/emollick-organizational-ai-gap.html</link><guid>emollick-organizational-ai-gap</guid><pubDate>Mon, 30 Nov 2026 22:21:55 +0000</pubDate><description>沃顿商学院教授 Ethan Mollick 11 月 30 日发帖，写了企业用 AI 的最大缺口：AI 用起来基本是单人体验，但企业组织是围着一群人一起工作建立的。帖子说有几种办法解决多人协作问题，各有利弊。</description><content:encoded><![CDATA[<p>沃顿商学院教授 Ethan Mollick 11 月 30 日发帖，写了企业用 AI 的最大缺口。他在 Substack 写了《The Organizational AI Gap》一文，帖子是这篇文章的导读。文章点出的缺口是：AI 用起来基本是单人体验，但企业组织是围着一群人一起工作建立的，两边对不上。</p>
+<h2>几种解法各有利弊，帖子没有点名</h2>
+<p>帖子说有几种办法解决多人协作问题，各有利弊，但没有在帖子里列出这些办法，也没有说哪种更好。具体解法在链接的文章里。</p>
+<h2>这是他观察到的缺口，不是实测结论</h2>
+<p>帖子没有给出企业采用数据，也没有说缺口有多大。措辞是他写文章提出的判断，处在观点阶段。</p>
+<h2>对读者来说，看点在解法清单</h2>
+<p>这篇帖子的价值在它把企业 AI 的问题从模型能力转到了组织形态：单人工具进多人组织，缺口不在模型，在协作方式。后续看点是文章里几种解法的具体写法，以及哪种解法在真实企业里跑得通。</p><h2>原文</h2><p>I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together. There are a few ways to solve the problem of multiplayer, with pros &amp; cons. https://www.oneusefulthing.org/p/the-organizational-ai-gap</p>]]></content:encoded></item>
+<item><title>OpenAI 提出两项原则：人必须留在未来掌控中</title><link>/xnews/a/openai-two-principles-control-superintelligence.html</link><guid>openai-two-principles-control-superintelligence</guid><pubDate>Mon, 30 Nov 2026 18:48:23 +0000</pubDate><description>OpenAI 11 月 30 日发帖，提出两项原则来为控制超级智能探路：AI 应当扩展人的潜能，也不能削弱人的能动性。正是这个信念，既是继续造更聪明 AI 的理由，也是给超级智能设限的理由。</description><content:encoded><![CDATA[<p>OpenAI 11 月 30 日发帖，开头一句话是人必须留在未来的掌控中。帖子说，AI 应当扩展人的潜能。AI 也不能削弱人的能动性。这个信念有两个指向：一边是继续造更聪明的 AI，一边是给超级智能设限。</p>
+<h2>两项原则的具体内容在链接文章里</h2>
+<p>帖子只说提出了两项原则来为这条路探路，没有在帖子里展开两项原则各自是什么。细节在帖子链接的 OpenAI 文章里。</p>
+<h2>这是原则表态，不是已经生效的标准</h2>
+<p>帖子没有给出两项原则的执行细节，也没有说哪些机构已经采纳。措辞是提议和探路，处在主张阶段。</p>
+<h2>对读者来说，看点在两项原则写了什么</h2>
+<p>这篇帖子的价值在它把继续造更聪明的 AI 和给超级智能设限说成同一个信念的两面。后续看点是链接文章里两项原则的具体写法，以及其他实验室会不会接话。</p><h2>原文</h2><p>People must remain in control of the future.<br><br>We believe AI should expand human potential, not diminish human agency. That belief is both the reason to keep building smarter AI and the reason to place limits on superintelligence.<br><br>We propose two principles to help chart that path:<br><br>https://openai.com/index/people-must-remain-in-control-of-the-future/</p>]]></content:encoded></item>
 <item><title>Burkov：大模型变不成科幻 AI，关键在可验证奖励</title><link>/xnews/a/burkov-llm-sci-fi-ai-rlvr.html</link><guid>burkov-llm-sci-fi-ai-rlvr</guid><pubDate>Sat, 28 Nov 2026 04:14:37 +0000</pubDate><description>Burkov 认为，大模型变成科幻电影里的 AI 并威胁人类的说法没有根据：数学和写代码之所以突飞猛进，是因为可验证奖励能无限生成合成习题，而创业、法律、医疗等领域既无对错之分，也造不出无限习题。</description><content:encoded><![CDATA[<p>Burkov 写道，大模型会演变成科幻电影里那种 AI、进而威胁人类的说法，是一句谎言。他认为没有任何证据支持这种演变，反而有大量证据指向相反的方向。</p>
 <h2>为什么数学和代码突飞猛进</h2>
 <p>Burkov 给出的理由叫 RLVR，也就是带可验证奖励的强化学习。在数学和软件开发里，结果要么正确，要么错误，奖励不是 1 就是 0，而且能生成的合成习题数量是无限的。这两个条件加在一起，让大模型在这两个领域进步飞快。</p>

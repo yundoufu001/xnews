@@ -1,5 +1,26 @@
 [
  {
+  "id": "darioamodei-five-principles-ai-legislation",
+  "title": "阿莫代给出 AI 立法五原则，含递归自我改进限速",
+  "dek": "Anthropic 首席执行官 Dario Amodei 11 月 30 日发帖，介绍《We Must Pace the Frontier》第二部分，提出五项 AI 立法原则，其中包括给递归自我改进设限速，让人类留在 AI 开发回路里。Anthropic 自身已把下一代模型的预训练推迟至少六周，用来提升安全与对齐。",
+  "author": "Dario Amodei",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "emollick-organizational-ai-gap",
+  "title": "莫利克：企业用 AI 的最大缺口在多人协作",
+  "dek": "沃顿商学院教授 Ethan Mollick 11 月 30 日发帖，写了企业用 AI 的最大缺口：AI 用起来基本是单人体验，但企业组织是围着一群人一起工作建立的。帖子说有几种办法解决多人协作问题，各有利弊。",
+  "author": "Ethan Mollick",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "openai-two-principles-control-superintelligence",
+  "title": "OpenAI 提出两项原则：人必须留在未来掌控中",
+  "dek": "OpenAI 11 月 30 日发帖，提出两项原则来为控制超级智能探路：AI 应当扩展人的潜能，也不能削弱人的能动性。正是这个信念，既是继续造更聪明 AI 的理由，也是给超级智能设限的理由。",
+  "author": "OpenAI",
+  "date": "2026-11-30"
+ },
+ {
   "id": "burkov-llm-sci-fi-ai-rlvr",
   "title": "Burkov：大模型变不成科幻 AI，关键在可验证奖励",
   "dek": "Burkov 认为，大模型变成科幻电影里的 AI 并威胁人类的说法没有根据：数学和写代码之所以突飞猛进，是因为可验证奖励能无限生成合成习题，而创业、法律、医疗等领域既无对错之分，也造不出无限习题。",
