@@ -1,5 +1,26 @@
 [
  {
+  "id": "anthropic-lattice-cryptography-papers",
+  "title": "Anthropic 发四篇格密码论文：新算法理论上更快，但现实密钥尺寸下仍远慢于现有方法",
+  "dek": "Anthropic 发布一组格密码理论论文：新算法在理论上能更快解开 ML-KEM 与 ML-DSA 背后的部分数学问题，但只对远超现实的密钥尺寸成立；现实尺寸下仍远慢于现有方法，对今天的安全系统没有直接影响。",
+  "author": "Anthropic",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "fchollet-who-solves-problem-ai-or-team",
+  "title": "Chollet：没有认知自主性的 AI 系统只是人手里的工具，解题的是人",
+  "dek": "François Chollet 发帖讨论功劳归属：团队造出 AI 系统解出科学问题，功劳该归团队还是系统？他的判断是，缺乏认知自主性、问题设定在人手里的系统只是工具，解题的是人。",
+  "author": "François Chollet",
+  "date": "2026-12-01"
+ },
+ {
+  "id": "sama-limits-superintelligence-relative-to-people",
+  "title": "奥特曼：超级智能要相对人类设上限，上限可以随安全信心提高",
+  "dek": "Sam Altman 发帖提出，超级智能的聪明程度应相对人类设上限，上限可随安全措施的信心与人类能力的增长而提高，理由是确保人类继续掌控未来。",
+  "author": "Sam Altman",
+  "date": "2026-11-30"
+ },
+ {
   "id": "darioamodei-five-principles-ai-legislation",
   "title": "阿莫代给出 AI 立法五原则，含递归自我改进限速",
   "dek": "Anthropic 首席执行官 Dario Amodei 11 月 30 日发帖，介绍《We Must Pace the Frontier》第二部分，提出五项 AI 立法原则，其中包括给递归自我改进设限速，让人类留在 AI 开发回路里。Anthropic 自身已把下一代模型的预训练推迟至少六周，用来提升安全与对齐。",
