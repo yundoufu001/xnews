@@ -1,5 +1,26 @@
 [
  {
+  "id": "anthropic-wellbeing-ai-use-study",
+  "title": "Anthropic 调查约 2000 名 Claude 用户：用 AI 的方式比用量更能说明幸福感",
+  "dek": "Anthropic 公布一项观察性研究：先调查约 2000 名 Claude 用户，六个月后回访约 600 人。结果显示 AI 用量和幸福感关联不大，用法关联更强；18 到 24 岁群体的能力感下滑最明显。",
+  "author": "Anthropic",
+  "date": "2026-12-02"
+ },
+ {
+  "id": "clement-delangue-state-of-open-source-ai-fall-2026",
+  "title": "Hugging Face 发布开源 AI 现状报告：平台已有 300 多万个公开模型",
+  "dek": "Hugging Face 发布最新《开源 AI 现状》报告：平台已有 300 多万个公开模型、100 万个数据集；只用开源模型的论文以 3 比 1 超过只用闭源模型；独立开发者下载占比从 17% 涨到 39%。",
+  "author": "Clement Delangue",
+  "date": "2026-12-01"
+ },
+ {
+  "id": "google-deepmind-ai-car-t-resistant-tumors",
+  "title": "DeepMind 用 AI 筛出候选化合物，让耐药肿瘤细胞重新对 CAR-T 疗法起反应",
+  "dek": "Google DeepMind 与学术合作伙伴用 AI 筛选出候选化合物，让耐药肿瘤细胞重新对 CAR-T 免疫疗法起反应，从数字模拟走到验证过的实验，成果以 Apache 2.0 协议开放。",
+  "author": "Google DeepMind",
+  "date": "2026-12-01"
+ },
+ {
   "id": "anthropic-lattice-cryptography-papers",
   "title": "Anthropic 发四篇格密码论文：新算法理论上更快，但现实密钥尺寸下仍远慢于现有方法",
   "dek": "Anthropic 发布一组格密码理论论文：新算法在理论上能更快解开 ML-KEM 与 ML-DSA 背后的部分数学问题，但只对远超现实的密钥尺寸成立；现实尺寸下仍远慢于现有方法，对今天的安全系统没有直接影响。",
