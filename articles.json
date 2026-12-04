@@ -1,5 +1,26 @@
 [
  {
+  "id": "anthropic-joint-statement-post-quantum-cryptography",
+  "title": "八家科技公司联署：支持美国政府后量子密码迁移指引，呼吁尽快转向 NIST 标准算法",
+  "dek": "Anthropic 12 月 3 日发帖，公布亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文八家公司签署的联合声明，支持美国政府关于转向 NIST 后量子密码标准算法的指引，呼吁尽快加速迁移。",
+  "author": "Anthropic",
+  "date": "2026-12-03"
+ },
+ {
+  "id": "emollick-ai-cyber-more-orderly",
+  "title": "Mollick：AI 网络安全局势比噩梦场景有序，暂时只是磕磕绊绊往前走",
+  "dek": "Ethan Mollick 12 月 3 日发帖，评价 AI 网络安全局势比噩梦场景有序得多：Anthropic 大张旗鼓谈 Mythos 推动了政府行动，闭源模型的网络安全工作似乎缓解了风险，加密公告赶在造成危害之前发布；他的结论是眼下只是在磕磕绊绊中应付过去。",
+  "author": "Ethan Mollick",
+  "date": "2026-12-03"
+ },
+ {
+  "id": "openai-how-we-measure-alignment",
+  "title": "OpenAI：对齐难测，三种方法合起来才够判断新模型放不放",
+  "dek": "OpenAI 12 月 3 日发帖，谈对齐测量为什么难：固定任务评估、训练与内部部署监控、对抗性审计三种方法各有局限，合起来才能为评估失齐风险和决定新模型发布提供更有力的证据；上一代的对齐证据未必够下一代用。",
+  "author": "OpenAI",
+  "date": "2026-12-03"
+ },
+ {
   "id": "anthropic-wellbeing-ai-use-study",
   "title": "Anthropic 调查约 2000 名 Claude 用户：用 AI 的方式比用量更能说明幸福感",
   "dek": "Anthropic 公布一项观察性研究：先调查约 2000 名 Claude 用户，六个月后回访约 600 人。结果显示 AI 用量和幸福感关联不大，用法关联更强；18 到 24 岁群体的能力感下滑最明显。",
