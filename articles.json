@@ -1,5 +1,47 @@
 [
  {
+  "id": "eugenevinitsky-opengigaflow-zero-shot-driving",
+  "title": "OpenGigaflow 发布：零人类驾驶数据，零样本接近驾驶基准最强水平",
+  "dek": "Eugene Vinitsky 12 月 4 日宣布发布 OpenGigaflow，称这是首个开源驾驶模拟器及配套训练智能体，在标准驾驶基准上零样本达到接近最强水平，而训练中没有用过任何人类驾驶数据。",
+  "author": "Eugene Vinitsky",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "sundarpichai-gemini-4-neon-momentum",
+  "title": "Pichai：Gemini 4 Neon 两周破 100 万亿 token，Antigravity 日活涨超 60%",
+  "dek": "谷歌 CEO Sundar Pichai 12 月 5 日报了 Gemini 4 Neon 上线两周的数字：API 累计 token 突破 100 万亿，达成速度比以往任何模型快 50%，Antigravity 日活用户增长超过 60%；Google AI Ultra 付费订阅翻了一倍多，Gemini 应用用量创历史新高。",
+  "author": "Sundar Pichai",
+  "date": "2026-12-05"
+ },
+ {
+  "id": "ylecun-open-models-knowledge-power",
+  "title": "LeCun：把 AI 锁起来只会让权力更集中，开源模型才是出路",
+  "dek": "Yann LeCun 12 月 5 日发长帖，主张 AI 是人类知识传播的巨大进步，把它锁起来会导致极其危险的权力集中，只有开源模型能造出多样的 AI 助手生态；他还以 C4 配方为例，驳斥有配方就能造武器的担忧。",
+  "author": "Yann LeCun",
+  "date": "2026-12-05"
+ },
+ {
+  "id": "anthropic-kaplan-pretraining-loss-trend",
+  "title": "Anthropic 首席科学家公开预训练损失曲线，谈损失作为前沿进度指标的利弊",
+  "dek": "OpenAI 的 Merettm 前不久公开了自家模型的预训练损失趋势，Anthropic 首席科学家 Jared Kaplan 现在公开了 Anthropic 的版本，并讨论了用损失衡量前沿进展的优点和缺点。",
+  "author": "Anthropic",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "mikeknoop-arc-prize-2026-symbolic-modeling",
+  "title": "ARC Prize 联合创始人：三代基准相继饱和，AI 已是强力的点子自动化器",
+  "dek": "ARC Prize 联合创始人 Mike Knoop 总结 2026 年 ARC Prize 结果：ARC-AGI-1、2、3 三代基准相继快速饱和，他已默认 AGI 进展会继续；今年最大的新想法是符号建模，能解出 ARC-AGI-3 的系统是强力的点子自动化器，还不是强力的创新者。",
+  "author": "Mike Knoop",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "rauchg-cryptographic-storm-field-guide",
+  "title": "Rauch：处在密码学风暴眼，真正要动手的是认证环节",
+  "dek": "Vercel CEO Guillermo Rauch 写了一篇后量子密码学生存指南：美国机构称前沿 AI 发现影响部分在用密码学，但不构成直接而广泛的威胁；日常浏览基本不受影响，真正要现在动手的是认证环节。",
+  "author": "Guillermo Rauch",
+  "date": "2026-12-03"
+ },
+ {
   "id": "anthropic-joint-statement-post-quantum-cryptography",
   "title": "八家科技公司联署：支持美国政府后量子密码迁移指引，呼吁尽快转向 NIST 标准算法",
   "dek": "Anthropic 12 月 3 日发帖，公布亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文八家公司签署的联合声明，支持美国政府关于转向 NIST 后量子密码标准算法的指引，呼吁尽快加速迁移。",
