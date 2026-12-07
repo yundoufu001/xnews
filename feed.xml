@@ -1,5 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>海外长文 · 中文改写</title><link>/xnews/</link><description>海外优质长文的中文改写，附原文链接。</description>
+<item><title>AdaJEPA：世界模型不该停止学习，测试时也要继续适应</title><link>/xnews/a/adajepa-adaptive-latent-world-model.html</link><guid>adajepa-adaptive-latent-world-model</guid><pubDate>Sat, 05 Dec 2026 14:39:31 +0000</pubDate><description>纽约大学 agentic learning ai lab 12 月 5 日发帖，介绍自适应潜在世界模型 AdaJEPA，把测试时适应引入 JEPA 世界模型，每一次行动带来新观测，每一次状态转移改进潜在表征与预测。</description><content:encoded><![CDATA[<p>纽约大学 agentic learning ai lab 12 月 5 日发帖，介绍自适应潜在世界模型 AdaJEPA。这篇帖子是系列中的第三条，作者是 Ying Wang、Oumayma Bounou、Yann LeCun 与 Mengye Ren，帖子把 AdaJEPA 标注为 Spotlight。</p>
+<h2>世界模型不该停止学习</h2>
+<p>帖子的标题句是：你的世界模型永远不该停止学习。团队把测试时适应引入 JEPA 世界模型，意思是模型在测试时也能继续学习。</p>
+<h2>每一步行动都带来新观测</h2>
+<p>在 AdaJEPA 的设定里，每一次行动都会带来新的观测，每一次状态转移都会改进潜在表征与预测。帖子没有展开实验结果与指标，落点在机制本身。</p>
+<h2>对读者来说，看点在后续的实验</h2>
+<p>帖子附了一张图，并链接了 Ying Wang 的介绍帖。后续值得看的是 AdaJEPA 在具体任务上的表现。</p><h2>原文</h2><p>3. AdaJEPA: An Adaptive Latent World Model (Spotlight)<br>@yingwww_ @oumaymabounou @ylecun @mengyer<br>Your world model should never stop learning. We introduce test-time adaptation to JEPA world models, where every action leads to a new observation and every transition refines the latent representation and prediction.<br>https://x.com/yingwww_/status/2073563670437904423</p>]]></content:encoded></item>
+<item><title>Chollet：智能体提效的关键在决策，把每个决策变成可测试的实验</title><link>/xnews/a/fchollet-agents-decisions-experiments.html</link><guid>fchollet-agents-decisions-experiments</guid><pubDate>Sun, 06 Dec 2026 21:10:52 +0000</pubDate><description>François Chollet 12 月 6 日发帖，认为智能体提效的关键是决策，它把每个决策都变成可以实测的经验问题，任何测试都只隔着一个提示词，而一年前这种系统测试还做不到。</description><content:encoded><![CDATA[<p>François Chollet 12 月 6 日发帖，谈智能体真正提效的地方。他认为关键落在决策质量上。智能体把每个决策都变成一个可以实测的经验问题。</p>
+<h2>任何能想到的测试，都只隔着一个提示词</h2>
+<p>Chollet 写道，智能体提效的主要方式，是让人更快做出更好的决策。做法是把每个决策都变成经验问题，任何能想到的测试或实验，都只隔着一个提示词。</p>
+<h2>一年前做不到的系统测试，现在可以常态化</h2>
+<p>他认为，所有重要决策现在都可以系统地测试，而这在一年前是不可能的。</p>
+<p>这篇帖子引用了他 5 月 18 日的旧帖。那条帖子说，决策一直是瓶颈所在，生产力的本质是做出开放性决策的速度，是缩减未来可能路径的速度。</p>
+<h2>对读者来说，先从一个决策开始试</h2>
+<p>这篇帖子没有给出具体工具或流程，落点很直接：下一个重要决策，先把它写成一个可以测试的问题，再决定。</p><h2>原文</h2><p>The primary way in which agents accelerate productivity is that they let you make better decisions, much faster, by turning every decision into an empirical problem. Any test/experiment you can imagine is a prompt away.<br><br>All important decisions can now be systematically tested, in a way that was impossible a year ago.</p>]]></content:encoded></item>
+<item><title>LeCun：当前 AI 连最简单的日常任务都够不着，短板在现实世界模型</title><link>/xnews/a/ylecun-ai-real-world-model.html</link><guid>ylecun-ai-real-world-model</guid><pubDate>Sun, 06 Dec 2026 15:34:43 +0000</pubDate><description>Yann LeCun 12 月 6 日发帖，认为当前 AI 把握现实世界的能力非常有限，连最简单的日常任务都够不着；他以斯蒂芬·霍金的心智模型作对照，认为这种智能今天的 AI 完全够不着。</description><content:encoded><![CDATA[<p>Yann LeCun 12 月 6 日发帖，谈当前 AI 理解现实世界的能力。这篇帖子是对 vincezanella 的回复。他的判断很直接。现在的 AI 在这件事上非常有限，有限到连最简单的日常任务都够不着。</p>
+<h2>连最简单的日常任务都够不着</h2>
+<p>LeCun 写道，他举那些例子，是为了说明当前 AI 把握现实世界的能力非常有限。最简单的日常任务，对现在的 AI 来说仍然遥不可及。</p>
+<h2>霍金那种心智模型，AI 今天完全够不着</h2>
+<p>他拿斯蒂芬·霍金作对照。霍金拥有异常强大的现实心智模型，能凭直觉把握物理规律，不必把数学写下来。LeCun 认为，正是这种智能，今天的 AI 完全够不着。</p>
+<h2>对读者来说，短板在把握现实世界的能力上</h2>
+<p>这篇帖子没有展开技术路线，落点是一个判断：当前 AI 的短板在把握现实世界的能力上，后续看点是世界模型路线能不能补上这一块。</p><h2>原文</h2><p>I use those examples to show that current AI is very limited in its ability to apprehend the real world.<br>So limited that even the simplest everyday tasks are out of reach of current AI.<br>Stephen Hawking had an unusually powerful mental model of reality that allowed him to intuit physical laws without actually writing down the mathematics. <br>It&#x27;s this kind of intelligence that is completely out of reach of AI today.</p>]]></content:encoded></item>
 <item><title>OpenGigaflow 发布：零人类驾驶数据，零样本接近驾驶基准最强水平</title><link>/xnews/a/eugenevinitsky-opengigaflow-zero-shot-driving.html</link><guid>eugenevinitsky-opengigaflow-zero-shot-driving</guid><pubDate>Fri, 04 Dec 2026 15:15:11 +0000</pubDate><description>Eugene Vinitsky 12 月 4 日宣布发布 OpenGigaflow，称这是首个开源驾驶模拟器及配套训练智能体，在标准驾驶基准上零样本达到接近最强水平，而训练中没有用过任何人类驾驶数据。</description><content:encoded><![CDATA[<p>Eugene Vinitsky 12 月 4 日宣布发布 OpenGigaflow。他在帖子里说，这是首个开源驾驶模拟器及配套的训练智能体，在标准驾驶基准上零样本达到接近最强水平，而训练中没有用过任何人类驾驶数据。</p>
 <h2>零人类驾驶数据，零样本上基准</h2>
 <p>OpenGigaflow 的两个数字是这条发布的关键：训练数据里人类驾驶数据是零，跑基准时也没有针对基准做专门训练。帖子没有给出具体是哪些基准，也没有给出接近最强水平的具体分数，细节在官方博客文章里。</p>

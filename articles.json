@@ -1,5 +1,26 @@
 [
  {
+  "id": "adajepa-adaptive-latent-world-model",
+  "title": "AdaJEPA：世界模型不该停止学习，测试时也要继续适应",
+  "dek": "纽约大学 agentic learning ai lab 12 月 5 日发帖，介绍自适应潜在世界模型 AdaJEPA，把测试时适应引入 JEPA 世界模型，每一次行动带来新观测，每一次状态转移改进潜在表征与预测。",
+  "author": "agentic learning ai lab",
+  "date": "2026-12-05"
+ },
+ {
+  "id": "fchollet-agents-decisions-experiments",
+  "title": "Chollet：智能体提效的关键在决策，把每个决策变成可测试的实验",
+  "dek": "François Chollet 12 月 6 日发帖，认为智能体提效的关键是决策，它把每个决策都变成可以实测的经验问题，任何测试都只隔着一个提示词，而一年前这种系统测试还做不到。",
+  "author": "François Chollet",
+  "date": "2026-12-06"
+ },
+ {
+  "id": "ylecun-ai-real-world-model",
+  "title": "LeCun：当前 AI 连最简单的日常任务都够不着，短板在现实世界模型",
+  "dek": "Yann LeCun 12 月 6 日发帖，认为当前 AI 把握现实世界的能力非常有限，连最简单的日常任务都够不着；他以斯蒂芬·霍金的心智模型作对照，认为这种智能今天的 AI 完全够不着。",
+  "author": "Yann LeCun",
+  "date": "2026-12-06"
+ },
+ {
   "id": "eugenevinitsky-opengigaflow-zero-shot-driving",
   "title": "OpenGigaflow 发布：零人类驾驶数据，零样本接近驾驶基准最强水平",
   "dek": "Eugene Vinitsky 12 月 4 日宣布发布 OpenGigaflow，称这是首个开源驾驶模拟器及配套训练智能体，在标准驾驶基准上零样本达到接近最强水平，而训练中没有用过任何人类驾驶数据。",
