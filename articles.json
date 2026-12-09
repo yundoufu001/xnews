@@ -1,5 +1,26 @@
 [
  {
+  "id": "clement-delangue-export-controls-open-source",
+  "title": "Clement Delangue：美国算力已占全球 72%，赢法是开源不是加码出口管制",
+  "dek": "Hugging Face 联合创始人 Clement Delangue 12 月 7 日发帖，质疑加码 AI 出口管制的热潮：美国已集中全球约 72% 的算力，他认为赢法是回到开放科学与开源 AI，继续加码出口管制没有意义。",
+  "author": "clem 🤗",
+  "date": "2026-12-07"
+ },
+ {
+  "id": "hamel-husain-sql-ai-evals-quail",
+  "title": "Hamel Husain：SQL 加 AI 函数会成为 AI 评估的关键基建",
+  "dek": "Hamel Husain 12 月 7 日发帖预测，SQL 与 AI 函数的结合会成为 AI 评估的关键基建；他还介绍了开源 SQL 引擎 Quail，称它从底层为 AI 原生设计，查询更快也更便宜。",
+  "author": "Hamel Husain",
+  "date": "2026-12-07"
+ },
+ {
+  "id": "shaun-johnson-seed-raise-less",
+  "title": "Shaun Johnson：种子轮创始人应该少融一点",
+  "dek": "Shaun Johnson 12 月 7 日发长帖，建议大多数种子轮创始人少融一点：头条融资额会变成错误的基准，高估值会抬高下一轮的门槛，融资本身也要花时间。",
+  "author": "shaunbjohnson",
+  "date": "2026-12-07"
+ },
+ {
   "id": "adajepa-adaptive-latent-world-model",
   "title": "AdaJEPA：世界模型不该停止学习，测试时也要继续适应",
   "dek": "纽约大学 agentic learning ai lab 12 月 5 日发帖，介绍自适应潜在世界模型 AdaJEPA，把测试时适应引入 JEPA 世界模型，每一次行动带来新观测，每一次状态转移改进潜在表征与预测。",

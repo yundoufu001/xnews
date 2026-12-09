@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hamel Husain：SQL 加 AI 函数会成为 AI 评估的关键基建</title><style>body{font-family:Georgia,"Songti SC",serif;max-width:720px;margin:0 auto;padding:24px 18px 60px;color:#1a1a1a;background:#fdfcf9;line-height:1.85}
+article{border-top:3px solid #111;padding-top:8px;margin-bottom:48px}h1{font-size:25px;line-height:1.4}h2{font-size:19px;margin-top:28px}
+.dek{color:#555}.meta{color:#888;font-size:13px}figure img{max-width:100%}figcaption{color:#888;font-size:12px}
+a{color:#0b5cad}.src a{word-break:break-all}.orig{color:#444;font-size:14px}.hd{color:#888;font-size:13px;letter-spacing:2px}
+.card{border-top:1px solid #ddd;padding:14px 0}.card h3{margin:4px 0;font-size:19px}.card p{margin:4px 0;color:#555}</style></head><body><p class="hd">海外长文 · 中文改写</p><article><h1>Hamel Husain：SQL 加 AI 函数会成为 AI 评估的关键基建</h1>
+<p class="dek">Hamel Husain 12 月 7 日发帖预测，SQL 与 AI 函数的结合会成为 AI 评估的关键基建；他还介绍了开源 SQL 引擎 Quail，称它从底层为 AI 原生设计，查询更快也更便宜。</p>
+<p class="meta">Hamel Husain（@HamelHusain）· 原帖 2026-12-07T18:17:00+00:00 · 收录 2026-12-09T08:50:00+08:00</p>
+<p>Hamel Husain 12 月 7 日发帖，预测 SQL 与 AI 函数的结合会成为 AI 评估的关键基建。他的理由落在智能体运行轨迹的数据形态上。</p>
+<h2>轨迹一半结构化一半非结构化，单靠 SQL 不够</h2>
+<p>智能体团队常把运行轨迹存在数据库里。这些轨迹同时包含结构化与非结构化部分，比如提示词和文本。要在大规模数据里看出门道，传统 SQL 得配上 AI 函数才行。</p>
+<p>他举了两个例子。传统 SQL 可以筛出失败的工具调用，AI 函数可以判断一条智能体消息的语气对不对。Snowflake 和 BigQuery 这类数据库已经内置 AI 函数，但他认为这些函数又慢又贵。</p>
+<p>直接让编程智能体去翻轨迹也不行。数据量一大，这条路同样又贵又慢。</p>
+<h2>Quail 把 SQL 查询和模型推理一起规划</h2>
+<p>Shreya 和同事正在做 Quail，一个从底层为 AI 原生设计的开源 SQL 引擎。Quail 把 SQL 查询和模型推理放在一起规划，目标是尽量多命中 KV 缓存、提高吞吐，换来更快也更便宜的查询。</p>
+<p>Husain 说，他一开始持怀疑态度，深入了解之后变得非常看好。Shreya 将在 12 月 11 日星期五上午 8 点（太平洋时间）做一场教程，报名链接在 Luma 上，报名的人都会收到录像。</p>
+<h2>对读者来说，先看 Quail 的实测数据</h2>
+<p>这篇帖子把判断落在一个具体产品上：Quail 能不能兑现更快更便宜的查询。后续看点是它的实测数据，以及 12 月 11 日教程里放出的细节。</p>
+<figure><img src="https://pbs.twimg.com/media/HY5UDmLaEAAX8bU.jpg?name=orig" alt="原帖配图" loading="lazy"><figcaption>原文附带一张 1200x1198 图片；未查看核验，不描述图片内容。</figcaption></figure>
+<p class="src">原文：<a href="https://x.com/HamelHusain/status/2130003658280751454">https://x.com/HamelHusain/status/2130003658280751454</a></p>
+<details><summary>英文原文（完整保留）</summary><p class="orig">Prediction: this will become critical infrastructure for AI evals.  <br><br>Teams often store their traces in a DB. Since agent traces contain structured and unstructured components (prompts, text, etc.), you need to combine traditional SQL with AI functions to make sense of data at scale.<br><br>For example, traditional SQL can filter for failed tool calls, and an AI function can determine whether an agent message has the right tone. DBs like Snowflake and BigQuery already have AI functions, but these tend to be slow and prohibitively expensive.   <br><br>Also, naively asking your coding agent to look at traces becomes expensive and slow at scale.<br><br>@sh_reya  and colleagues are building Quail, an open-source SQL engine designed from the ground up to be AI-native. Quail jointly plans SQL queries and model inference to maximize KV cache hits and throughput, resulting in dramatically faster, cost-efficient queries (see graphs below).  See https://fsdatalab.github.io/blog/<br><br>I was skeptical at first, but after digging into this, I&#x27;m very bullish.  Shreya is doing a tutorial Friday, Dec 11 at 8 a.m. PT. Sign up at https://luma.com/ai-sql <br><br>(Recording  is sent to to everyone who signs up.)</p></details>
+</article></body></html>
