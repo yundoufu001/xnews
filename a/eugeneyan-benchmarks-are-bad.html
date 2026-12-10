@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Eugene Yan：被引用最多的公开评测，不少是坏的</title><style>body{font-family:Georgia,"Songti SC",serif;max-width:720px;margin:0 auto;padding:24px 18px 60px;color:#1a1a1a;background:#fdfcf9;line-height:1.85}
+article{border-top:3px solid #111;padding-top:8px;margin-bottom:48px}h1{font-size:25px;line-height:1.4}h2{font-size:19px;margin-top:28px}
+.dek{color:#555}.meta{color:#888;font-size:13px}figure img{max-width:100%}figcaption{color:#888;font-size:12px}
+a{color:#0b5cad}.src a{word-break:break-all}.orig{color:#444;font-size:14px}.hd{color:#888;font-size:13px;letter-spacing:2px}
+.card{border-top:1px solid #ddd;padding:14px 0}.card h3{margin:4px 0;font-size:19px}.card p{margin:4px 0;color:#555}</style></head><body><p class="hd">海外长文 · 中文改写</p><article><h1>Eugene Yan：被引用最多的公开评测，不少是坏的</h1>
+<p class="dek">Eugene Yan 12 月 6 日发帖说，他翻了约 20 个评测，发现不少被引用最多的公开基准存在无法完成的任务、评分错误等问题，而用户往往没时间分辨基准是噪声大、饱和还是干脆就是坏的。</p>
+<p class="meta">Eugene Yan（@eugeneyan）· 原帖 2026-12-06T21:37:22+00:00 · 收录 2026-12-08T08:29:05+08:00</p>
+<p>Eugene Yan 12 月 6 日发帖，开门见山：一些被引用最多的公开评测是坏的，他也不知道该怎么办。</p>
+<h2>约 20 个评测里翻出的问题</h2>
+<p>他翻了大约 20 个评测，里面有这类问题：无法完成的任务、评分错误、惩罚模型做细致活，或者不奖励细致活，比如重构和验证。</p>
+<h2>用户没时间分辨基准的好坏</h2>
+<p>这让他很头疼，因为用户要靠评测结果做决定，却可能没时间搞清楚一个基准是噪声大、已经饱和，还是干脆就是坏的。大家一般只看最高性能，或者看性能随投入变化的曲线，也就是性能除以成本。Yan 认为这样会丢掉很多细节。</p>
+<h2>成本之外，还有更值得测的东西</h2>
+<p>评测里对成本的强调很多。Yan 说，在极大规模的使用场景下，成本也许确实重要，但这种强调可能分散了对其他问题的注意，比如可靠性：能不能把活完全交给模型，不再人工复核。还有任务本身是不是够有代表性，比如多轮对话这类真实场景。</p>
+<h2>三条出路，各有代价</h2>
+<p>Yan 列了三件可以做的事。第一件是不管它们，零投入，但问题也原样留在那里。第二件是分叉出来自己修，拿到更干净的读数。第三件是把修正推回给评测维护者，这条路花的时间更多。</p>
+<p>帖子结尾，他向读者征求想法：有没有更好的办法。</p>
+<h2>读者可以怎么用</h2>
+<p>下次看到评测榜单，先别只看最高分。多问一句：这个基准测的是不是你真正要用的场景，模型能不能在没人复核的情况下交活。Yan 自己也没定论，这篇帖子更像一次公开求助。</p>
+
+<p class="src">原文：<a href="https://x.com/eugeneyan/status/2129691693238874302">https://x.com/eugeneyan/status/2129691693238874302</a></p>
+<details><summary>英文原文（完整保留）</summary><p class="orig">some of the most cited public benchmarks are bad, and i don’t know what do do about it<br><br>from the ~20 evals i dug into, there are issues like impossible tasks, grader errors, penalizing / not rewarding models for care (e.g., refactoring, verification), etc.<br><br>this is frustrating because users rely on these benchmark results to make decisions, and they may not have the time to understand if the benchmark is noisy or saturated or just plain bad. they either look at the performance at max, or maybe effort curves to look at performance / cost. but i think this loses a lot of nuance. relatedly, there’s a lot of emphasis on cost, and maybe that matters for use cases at extreme scale. but i think this may be a distraction from other issues, such as measuring reliability (can we fully delegate without review), more representative tasks (multi-turn, conversation), <br><br>there are a few things we could do<br>• leave them; zero effort but ignores the problem<br>• fork and fix so we have a cleaner read<br>• upstream the fixes to benchmark maintainers, though takes more time<br><br>if you have ideas on how to make this better, please let me know!</p></details>
+</article></body></html>

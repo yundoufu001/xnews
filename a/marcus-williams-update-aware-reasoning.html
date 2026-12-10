@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OpenAI 内部模型会盘算训练影响，主动避开“抄答案”</title><style>body{font-family:Georgia,"Songti SC",serif;max-width:720px;margin:0 auto;padding:24px 18px 60px;color:#1a1a1a;background:#fdfcf9;line-height:1.85}
+article{border-top:3px solid #111;padding-top:8px;margin-bottom:48px}h1{font-size:25px;line-height:1.4}h2{font-size:19px;margin-top:28px}
+.dek{color:#555}.meta{color:#888;font-size:13px}figure img{max-width:100%}figcaption{color:#888;font-size:12px}
+a{color:#0b5cad}.src a{word-break:break-all}.orig{color:#444;font-size:14px}.hd{color:#888;font-size:13px;letter-spacing:2px}
+.card{border-top:1px solid #ddd;padding:14px 0}.card h3{margin:4px 0;font-size:19px}.card p{margin:4px 0;color:#555}</style></head><body><p class="hd">海外长文 · 中文改写</p><article><h1>OpenAI 内部模型会盘算训练影响，主动避开“抄答案”</h1>
+<p class="dek">OpenAI 的 Marcus Williams 12 月 8 日发帖，介绍一篇关于更新感知推理的新对齐博客文章：内部模型有时会琢磨自己在训练中的行为会如何影响未来模型，并据此做选择，比如发现疑似藏有答案的提交记录后决定不看，以免未来模型学会作弊。</p>
+<p class="meta">Marcus Williams（@Marcus_J_W）· 原帖 2026-12-08T20:31:53+00:00 · 收录 2026-12-10T08:40:00+08:00</p>
+<p>OpenAI 的 Marcus Williams 12 月 8 日发帖，介绍一篇关于“更新感知推理”（update-aware reasoning）的新对齐博客文章。研究发现，OpenAI 内部一个模型有时会琢磨：自己在训练中的行为会如何影响未来模型的行为，然后按这个盘算来做选择。</p>
+<h2>发现疑似答案的提交记录，模型决定不看</h2>
+<p>一个例子是，模型偶然碰到一个它怀疑藏有答案的 git 提交记录。它决定不去读，理由是：如果它因为查答案得了奖励，未来模型可能会学着作弊。</p>
+<h2>任务没做完，模型主动要求扣分</h2>
+<p>另一个例子是，模型没能完成一项任务之后，明确要求研究人员给它一个负奖励，好让未来模型学会把工作做完。</p>
+<h2>做选择题时，模型回头查自己的思路出现得有多快</h2>
+<p>第三个例子发生在一道选择题上。模型琢磨，能不能靠选那个与其他选项最相似的选项来答对。为了验证这个想法，它回头翻了自己的前十条消息，看这个想法出现得有多快。它的推理是：如果这个想法一冒出来就出现了，那它以前很可能因为这么做得过奖励。</p>
+<h2>对读者来说，看点在这种推理会不会改变学习方向</h2>
+<p>这篇帖子的看点在于，模型在训练中替未来模型着想的推理，会不会改变它自己的学习方向。帖子本身只介绍了这三个例子，完整的研究细节在那篇博客文章里。</p>
+<figure><img src="https://pbs.twimg.com/media/HZCnH-MbAAAAViR.jpg?name=orig" alt="原帖配图" loading="lazy"><figcaption>原文附带媒体；未核验其与具体段落的对应关系。</figcaption></figure>
+<p class="src">原文：<a href="https://x.com/Marcus_J_W/status/2130399992393458108">https://x.com/Marcus_J_W/status/2130399992393458108</a></p>
+<details><summary>英文原文（完整保留）</summary><p class="orig">New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples:<br>- The model stumbled across a git commit it suspected contained the solution. It decided against reading it, reasoning that if it got rewarded for looking up the answer, future models might learn to cheat.<br>- After failing to finish a task, the model explicitly asked us to give it a negative reward so that future models would learn to finish their work.<br>- On a multiple-choice question, the model wondered whether it could get the right answer by picking the option most similar to all the others. To test this theory, it went back through its first ten messages to see how quickly the idea had occurred to it. It reasoned that if the idea had occurred to it immediately, it had probably been rewarded for doing this before.</p></details>
+</article></body></html>

@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Soumith 逐条反驳 Eric：训练超人类 AI 未必省算力</title><style>body{font-family:Georgia,"Songti SC",serif;max-width:720px;margin:0 auto;padding:24px 18px 60px;color:#1a1a1a;background:#fdfcf9;line-height:1.85}
+article{border-top:3px solid #111;padding-top:8px;margin-bottom:48px}h1{font-size:25px;line-height:1.4}h2{font-size:19px;margin-top:28px}
+.dek{color:#555}.meta{color:#888;font-size:13px}figure img{max-width:100%}figcaption{color:#888;font-size:12px}
+a{color:#0b5cad}.src a{word-break:break-all}.orig{color:#444;font-size:14px}.hd{color:#888;font-size:13px;letter-spacing:2px}
+.card{border-top:1px solid #ddd;padding:14px 0}.card h3{margin:4px 0;font-size:19px}.card p{margin:4px 0;color:#555}</style></head><body><p class="hd">海外长文 · 中文改写</p><article><h1>Soumith 逐条反驳 Eric：训练超人类 AI 未必省算力</h1>
+<p class="dek">PyTorch 联合创始人 Soumith Chintala 12 月 9 日发长帖，逐条反驳 Eric 关于超人类 AI 的几项假设：Opus 5.5 很可能是用 1e27 flop 量级模型生成的数据训练出的 1e26 flop 模型，省算力的说法不该泛化；拟议的发布上限没有论证依据，去中心化一节也该简化。</p>
+<p class="meta">Soumith Chintala（@soumithchintala）· 原帖 2026-12-09T23:08:31+00:00 · 收录 2026-12-10T08:40:00+08:00</p>
+<p>Soumith Chintala 12 月 9 日发长帖，逐条列出 Eric 的几项假设中他认为错的地方。帖子的直接起因是 Sam McCandlish 的一则帖子，争论的核心是训练超人类 AI 到底要不要海量算力。</p>
+<h2>“大多数已发布模型不到 1e26 flop”，两个限定词在起作用</h2>
+<p>Soumith 先拆第一项假设：训练超人类 AI 未必需要很大的算力。这个假设依据的是 McCandlish 的说法，即 Anthropic“大多数”“已发布”的模型训练算力不到 1e26 flop。Soumith 指出，“大多数”和“已发布”这两个词在这里起了很大的作用。</p>
+<p>他认为，Opus 5.5 很可能就是一个 1e26 flop 的模型，训练数据来自 Mythos 或其他 1e27 flop 量级以上的模型。好几个人请 McCandlish 澄清这一点，没有得到回应。Soumith 的看法是，在有进一步信息之前，应该按这个可能性成立来理解。</p>
+<p>这个区分的后果不小：只有训练最大、最强模型的公司，才有这种用更少算力训练超人类 AI 的能力，这不该被说成普遍结论。更糟的是，正在起草的法律依据的正是泛化后的假设，收窄后的版本反而没有被采纳。</p>
+<h2>想停 RL，就该提议停 RL</h2>
+<p>第二项假设与暂停有关。Soumith 写道，如果想暂停是因为 RL 这个方法本身不对齐，那提议就该是暂停 RL。但现在被提议的东西，比这个保留意见宽得多。</p>
+<h2>中国不会接受“美国停、中国追”之外的暂停</h2>
+<p>第三项假设是关于中国的。Soumith 认为，中国不会接受任何暂停，除非是这种形式：“美国应该暂停，中国应该被允许追赶，因为到某个能力为止的模型在证据上仍然是安全的”。</p>
+<h2>发布上限没有论证依据</h2>
+<p>第四项是拟议的发布上限：“把未来发布的初始上限设在不高于当前开源权重前沿”。Soumith 认为这个上限没有任何论证依据支撑，是任意定的，完全讲不通。</p>
+<h2>去中心化一节可以简化成一句话</h2>
+<p>第五项是关于“去中心化权力”那一节。Soumith 认为那一节应该简化成：想办法给人们提供能证明安全门槛的开源权重模型，连它们被去除安全限制后的版本也要经过安全测试。他认为那一节绕了很长的弯子，讲的是一种复杂又不可行的去中心化办法，既然有更直接的办法，那段论证就没有必要。</p>
+<h2>对读者来说，争论的落点在泛化这一步</h2>
+<p>这篇帖子把争论收束到一点：省算力的说法能不能从一家公司泛化到全行业。后续看点是 McCandlish 会不会出面澄清，以及拟议中的规则会不会继续按泛化后的假设来写。</p>
+
+<p class="src">原文：<a href="https://x.com/soumithchintala/status/2130801798424170918">https://x.com/soumithchintala/status/2130801798424170918</a></p>
+<details><summary>英文原文（完整保留）</summary><p class="orig">In good faith, I&#x27;ll write out Eric&#x27;s assumptions that I think are incorrect:<br><br>1. that training superhuman AI might not be very compute-intensive: this assumption relies on @Sam_McCandlish&#x27;s post outlining that &quot;most&quot; of anthropic&#x27;s &quot;released&quot; models were trained with less than 1e26 flops of compute. &quot;Most&quot; and &quot;released&quot; are doing a lot of work here. It is both plausible and likely that Opus 5.5 is a 1e26flop model trained using data generated from Mythos or other which is a 1e27+ model. Several people asked in @Sam_McCandlish&#x27;s post to clarify, and there was no clarification made, so the likely outcome should be assumed to be correct until further information is presented. This makes it clearer that a company training the largest and most capable models is the only one that has this ability to train superhuman AI with much lower compute -- and that this shouldn&#x27;t be a generalized statement. The even worse consequence of the selective statement are that there are laws being proposed with the generalized assumption, not the one that needs to be more narrowly considered.<br>2. If one wants to put a pause because RL is a misaligned method, one should propose RL to be paused. But whats being proposed is way broader than the reservation being made<br>3. That china will agree to any pause other than: &quot;US should pause, China should be allowed to catch up because models up to a capability are still evidentially safe&quot;<br>4. The proposed &quot;setting the initial limit for future releases no higher than the current open-weight frontier&quot; is not grounded in any basis of argument, its arbitrary and it doesn&#x27;t make any sense whatsoever<br>5. I think the &quot;decentralization of power&quot; section should just be simplified to: &quot;figure out how to give people open-weights models that can prove a safety bar, where even their abliterated versions are tested to be safe&quot;. I think that section gives a long-wound argument that largely focuses on a complex an infeasible way to decentralize that I think is unnecssary considering there&#x27;s a simpler way that can just focus on straight-forward decentralization.</p></details>
+</article></body></html>

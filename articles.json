@@ -1,5 +1,26 @@
 [
  {
+  "id": "dario-amodei-california-ai-safety-bills",
+  "title": "Amodei：加州 AI 安全法案开了个好头，Anthropic 愿直接参与立法",
+  "dek": "Anthropic 首席执行官 Dario Amodei 12 月 8 日发长帖，欢迎加州本周公布的多项 AI 安全法案：前沿模型算力门槛从 10^26 降到 10^25，堵上了 Opus 5.5 不受监管的漏洞；他还肯定了嵌入式评估、举报人保护与发布叫停权等条款，同时提醒个别条款可能带来反向激励。",
+  "author": "Dario Amodei",
+  "date": "2026-12-08"
+ },
+ {
+  "id": "marcus-williams-update-aware-reasoning",
+  "title": "OpenAI 内部模型会盘算训练影响，主动避开“抄答案”",
+  "dek": "OpenAI 的 Marcus Williams 12 月 8 日发帖，介绍一篇关于更新感知推理的新对齐博客文章：内部模型有时会琢磨自己在训练中的行为会如何影响未来模型，并据此做选择，比如发现疑似藏有答案的提交记录后决定不看，以免未来模型学会作弊。",
+  "author": "Marcus Williams",
+  "date": "2026-12-08"
+ },
+ {
+  "id": "soumith-chintala-eric-superhuman-ai-compute",
+  "title": "Soumith 逐条反驳 Eric：训练超人类 AI 未必省算力",
+  "dek": "PyTorch 联合创始人 Soumith Chintala 12 月 9 日发长帖，逐条反驳 Eric 关于超人类 AI 的几项假设：Opus 5.5 很可能是用 1e27 flop 量级模型生成的数据训练出的 1e26 flop 模型，省算力的说法不该泛化；拟议的发布上限没有论证依据，去中心化一节也该简化。",
+  "author": "Soumith Chintala",
+  "date": "2026-12-09"
+ },
+ {
   "id": "clement-delangue-export-controls-open-source",
   "title": "Clement Delangue：美国算力已占全球 72%，赢法是开源不是加码出口管制",
   "dek": "Hugging Face 联合创始人 Clement Delangue 12 月 7 日发帖，质疑加码 AI 出口管制的热潮：美国已集中全球约 72% 的算力，他认为赢法是回到开放科学与开源 AI，继续加码出口管制没有意义。",
@@ -19,6 +40,27 @@
   "dek": "Shaun Johnson 12 月 7 日发长帖，建议大多数种子轮创始人少融一点：头条融资额会变成错误的基准，高估值会抬高下一轮的门槛，融资本身也要花时间。",
   "author": "shaunbjohnson",
   "date": "2026-12-07"
+ },
+ {
+  "id": "amodei-anthropic-policy-record",
+  "title": "阿莫代长文自辩：Anthropic 的 AI 立法立场从来没变过",
+  "dek": "Anthropic CEO 阿莫代 12 月 7 日发长帖，回应外界对其公司立法立场的质疑。他列出未来要支持的五项内容，再从 2024 年 SB 1047 讲起，说明公司为什么走妥协路线，并承认泄露的联邦法案草稿在执行上有两处失误。",
+  "author": "Dario Amodei",
+  "date": "2026-12-07"
+ },
+ {
+  "id": "eugeneyan-benchmarks-are-bad",
+  "title": "Eugene Yan：被引用最多的公开评测，不少是坏的",
+  "dek": "Eugene Yan 12 月 6 日发帖说，他翻了约 20 个评测，发现不少被引用最多的公开基准存在无法完成的任务、评分错误等问题，而用户往往没时间分辨基准是噪声大、饱和还是干脆就是坏的。",
+  "author": "Eugene Yan",
+  "date": "2026-12-06"
+ },
+ {
+  "id": "mollick-two-curves-intelligence-cost",
+  "title": "Mollick：按今天的性价比挑 AI 模型，两条曲线会让你后悔",
+  "dek": "沃顿商学院教授 Ethan Mollick 12 月 6 日发帖说，每次有人主张按工作配最便宜的够用模型，他都会想起两条曲线：更聪明的模型出错更少，收益会复利放大；模型价格还在快速下跌，Epoch 估计每季度降 47%。",
+  "author": "Ethan Mollick",
+  "date": "2026-12-06"
  },
  {
   "id": "adajepa-adaptive-latent-world-model",
