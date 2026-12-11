@@ -1,5 +1,26 @@
 [
  {
+  "id": "anthropic-half-million-ai-survey-transcripts",
+  "title": "Anthropic 公开近 50 万人 AI 调查，附 187,098 份授权对话记录",
+  "dek": "Anthropic 12 月 10 日发帖，公开今年秋季一项覆盖 180 个国家、近 50 万人的调查结果，内容是 AI 怎样改变受访者的生活，以及他们希望开发 AI 的公司怎么做。随结果一同公开的，还有 187,098 份经本人许可的对话记录。",
+  "author": "Anthropic",
+  "date": "2026-12-10"
+ },
+ {
+  "id": "openai-gpt62-astra-cryoem-protein-map",
+  "title": "GPT-6.2 Astra 数小时重建蛋白三维图，常规分析要数周",
+  "dek": "OpenAI 12 月 10 日发帖称，GPT-6.2 Astra 自己写软件分析冷冻电镜原始图像，数小时就拼出一张蛋白质三维图，这类分析通常要花数周。OpenAI 还与 Ligo Biosciences 一起做了 CryoAnalysisBench，共 100 项任务。",
+  "author": "OpenAI",
+  "date": "2026-12-10"
+ },
+ {
+  "id": "pushmeet-alphafold-kinome-cell-wiring",
+  "title": "DeepMind 发布 AlphaFold Kinome，给细胞内部信号网络画接线图",
+  "dek": "Pushmeet Kohli 12 月 10 日发帖宣布，Google DeepMind 推出 AlphaFold Kinome，用来摸清细胞内部的信号接线。这个模型据称是首个跑赢湿实验室肽段筛选的 AI 模型，能把激酶候选名单砍掉近三分之二。",
+  "author": "Pushmeet Kohli",
+  "date": "2026-12-10"
+ },
+ {
   "id": "dario-amodei-california-ai-safety-bills",
   "title": "Amodei：加州 AI 安全法案开了个好头，Anthropic 愿直接参与立法",
   "dek": "Anthropic 首席执行官 Dario Amodei 12 月 8 日发长帖，欢迎加州本周公布的多项 AI 安全法案：前沿模型算力门槛从 10^26 降到 10^25，堵上了 Opus 5.5 不受监管的漏洞；他还肯定了嵌入式评估、举报人保护与发布叫停权等条款，同时提醒个别条款可能带来反向激励。",
