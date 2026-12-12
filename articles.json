@@ -1,5 +1,19 @@
 [
  {
+  "id": "anthropic-risk-report-updates-automated-research-misalignment",
+  "title": "Anthropic 更新 8 月风险报告，重估自动化 AI 研究与失准风险",
+  "dek": "Anthropic 12 月 11 日发帖，宣布给 2026 年 8 月的风险报告补两份更新。公司称，最新的内部模型已经改变了它对两类风险的评估，一类是自动化 AI 研究，另一类是失准。",
+  "author": "Anthropic",
+  "date": "2026-12-11"
+ },
+ {
+  "id": "anthropic-survey-interviews-14-years-conversations",
+  "title": "Anthropic 近 50 万人访谈，合计 14 年对话时长",
+  "dek": "Anthropic 12 月 10 日发帖致谢近 50 万名访谈参与者，并给出一个总量数字：这些访谈加起来相当于 14 年的对话时长，超过任何一位研究者独自能完成的访谈量。",
+  "author": "Anthropic",
+  "date": "2026-12-10"
+ },
+ {
   "id": "anthropic-half-million-ai-survey-transcripts",
   "title": "Anthropic 公开近 50 万人 AI 调查，附 187,098 份授权对话记录",
   "dek": "Anthropic 12 月 10 日发帖，公开今年秋季一项覆盖 180 个国家、近 50 万人的调查结果，内容是 AI 怎样改变受访者的生活，以及他们希望开发 AI 的公司怎么做。随结果一同公开的，还有 187,098 份经本人许可的对话记录。",

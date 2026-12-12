@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>海外长文 · 中文改写</title><link>/xnews/</link><description>海外优质长文的中文改写，附原文链接。</description>
+<item><title>Anthropic 更新 8 月风险报告，重估自动化 AI 研究与失准风险</title><link>/xnews/a/anthropic-risk-report-updates-automated-research-misalignment.html</link><guid>anthropic-risk-report-updates-automated-research-misalignment</guid><pubDate>Fri, 11 Dec 2026 00:35:17 +0000</pubDate><description>Anthropic 12 月 11 日发帖，宣布给 2026 年 8 月的风险报告补两份更新。公司称，最新的内部模型已经改变了它对两类风险的评估，一类是自动化 AI 研究，另一类是失准。</description><content:encoded><![CDATA[<p>Anthropic 12 月 11 日发帖，宣布给 2026 年 8 月的风险报告补两份更新。更新的起因写得很直白：公司最新的内部模型，已经改变了他们对两类风险的评估。</p>
+<h2>两类风险，一类管研究，一类管失准</h2>
+<p>第一类是自动化 AI 研究，也就是模型自己推进 AI 研发这件事带来的风险。第二类是失准，模型的目标和行为偏离人类意图的风险。链接卡片把这两类都归到灾难性风险名下，一类来自失准，一类来自自动化的 AI 研究与开发。</p>
+<p>帖子没有交代评估是上调还是下调，也没有给出新的风险等级。Anthropic 只说，链接里的文章汇总了这两份更新，并说明公司打算怎样压低这两类风险。</p>
+<h2>内部模型先变，评估跟着改</h2>
+<p>这条帖子真正透露的信息在顺序上。先有内部模型的变化，再有风险评估的修订，公开版本随后补上。外界能看到的，是 Anthropic 自己承认旧评估已经跟不上自家最新模型。</p>
+<p>更新页：https://www.anthropic.com/news/risk-report-updates</p>
+<p>关心 Anthropic 安全口径的人，下一步可以把更新页和 8 月版报告对照着读，先确认两类风险的评估方向，再看它给出的压低风险办法。</p><h2>原文</h2><p>We’re publishing two updates to our August 2026 Risk Report. These updates reflect how our latest internal models have changed our assessment of two risks: automated AI research and misalignment.<br><br>In this post, we summarize these updates, and describe our approach to reducing these risks: https://www.anthropic.com/news/risk-report-updates</p>]]></content:encoded></item>
+<item><title>Anthropic 近 50 万人访谈，合计 14 年对话时长</title><link>/xnews/a/anthropic-survey-interviews-14-years-conversations.html</link><guid>anthropic-survey-interviews-14-years-conversations</guid><pubDate>Thu, 10 Dec 2026 17:25:27 +0000</pubDate><description>Anthropic 12 月 10 日发帖致谢近 50 万名访谈参与者，并给出一个总量数字：这些访谈加起来相当于 14 年的对话时长，超过任何一位研究者独自能完成的访谈量。</description><content:encoded><![CDATA[<p>Anthropic 12 月 10 日发帖，向参与其公众访谈的近 50 万人致谢，并补了一个总量数字：这些访谈加起来，相当于 14 年的对话时长。</p>
+<h2>14 年，单个研究者做不完的量</h2>
+<p>Anthropic 把这句话说得很满：14 年的对话，超过任何一位研究者独自能完成的访谈量。链接卡片给出了访谈的底数，2026 年 10 月共访谈 490,074 人，问的是他们想要什么样的 AI。</p>
+<p>这个数字的用处，是把「近 50 万人」换算成时间。人数说明覆盖面，14 年说明材料体量，两者放在一起，才看得出这批访谈为什么需要公开出来供人查阅。</p>
+<p>访谈结果页：https://institute.anthropic.com/your-thoughts-on-ai/</p>
+<p>想引用这项调查的人，下一步可以直接去结果页读访谈材料。14 年只说明体量，受访者到底说了什么，还得回到原文里看。</p><h2>原文</h2><p>We are grateful to the nearly half a million people who took the time to contribute. In total, these interviews add up to 14 years of conversations, more than any one researcher could conduct. <br><br>Read them here: https://institute.anthropic.com/your-thoughts-on-ai/</p>]]></content:encoded></item>
 <item><title>Anthropic 公开近 50 万人 AI 调查，附 187,098 份授权对话记录</title><link>/xnews/a/anthropic-half-million-ai-survey-transcripts.html</link><guid>anthropic-half-million-ai-survey-transcripts</guid><pubDate>Thu, 10 Dec 2026 17:25:23 +0000</pubDate><description>Anthropic 12 月 10 日发帖，公开今年秋季一项覆盖 180 个国家、近 50 万人的调查结果，内容是 AI 怎样改变受访者的生活，以及他们希望开发 AI 的公司怎么做。随结果一同公开的，还有 187,098 份经本人许可的对话记录。</description><content:encoded><![CDATA[<p>Anthropic 12 月 10 日发帖，公开一项今年秋季做的调查。受访者近 50 万人，分布在 180 个国家，谈的是两件事：AI 正在怎样改变他们的生活，以及他们希望开发 AI 的公司怎么做。</p>
 <p>链接页面的卡片信息把人数写得更具体：2026 年 10 月共访谈 490,074 人，主题是他们想要什么样的 AI。</p>
 <h2>187,098 份对话记录一同公开</h2>
