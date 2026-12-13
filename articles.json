@@ -1,5 +1,26 @@
 [
  {
+  "id": "artificial-analysis-gpt63-astra-intelligence-index",
+  "title": "GPT-6.3 Astra 智能指数排第二，单任务成本约为榜首四分之一",
+  "dek": "Artificial Analysis 12 月 11 日发帖评测 GPT-6.3 Astra：最高努力档智能指数 64 分，只落后 Claude Fable 5.2 一分，单任务成本 6.13 美元，对手是 26.54 美元。",
+  "author": "Artificial Analysis",
+  "date": "2026-12-11"
+ },
+ {
+  "id": "deepmind-canos-pst-switch-power-grid",
+  "title": "DeepMind 两款电网模型 CANOS-PST 与 CANOS-Switch：毫秒级绕开拥堵瓶颈",
+  "dek": "Google DeepMind 12 月 11 日发帖发布 CANOS-PST 和 CANOS-Switch，两款基于物理的 AI 模型用现有电网硬件改道电力，缓解拥堵的速度以毫秒计。",
+  "author": "Google DeepMind",
+  "date": "2026-12-11"
+ },
+ {
+  "id": "openai-gpt63-astra-persistent-mode",
+  "title": "GPT-6.3 Astra 持久模式：单个请求可跑超过一天",
+  "dek": "OpenAI 12 月 11 日发帖介绍 GPT-6.3 Astra 的 Persistent mode，单个请求可投入超过一天的时间，靠反复实验改进成果。",
+  "author": "OpenAI",
+  "date": "2026-12-11"
+ },
+ {
   "id": "anthropic-risk-report-updates-automated-research-misalignment",
   "title": "Anthropic 更新 8 月风险报告，重估自动化 AI 研究与失准风险",
   "dek": "Anthropic 12 月 11 日发帖，宣布给 2026 年 8 月的风险报告补两份更新。公司称，最新的内部模型已经改变了它对两类风险的评估，一类是自动化 AI 研究，另一类是失准。",
