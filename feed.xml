@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>海外长文 · 中文改写</title><link>/xnews/</link><description>海外优质长文的中文改写，附原文链接。</description>
+<item><title>GPT-6.3 Astra 采用速度前所未有，套餐速度略有下降</title><link>/xnews/a/openai-gpt63-astra-adoption-speed-degraded.html</link><guid>openai-gpt63-astra-adoption-speed-degraded</guid><pubDate>Sat, 12 Dec 2026 18:12:41 +0000</pubDate><description>OpenAI 员工 Tibo 12 月 12 日发帖称 GPT-6.3 Astra 采用速度前所未有，流量越过往常峰值还在涨，套餐的默认与快速速度略有下降，API 无问题。</description><content:encoded><![CDATA[<p>负责 Codex 与 ChatGPT 的 OpenAI 员工 Tibo 12 月 12 日发帖说，GPT-6.3 Astra 的采用速度快到他们从未见过。往常流量涨到某个点就会见顶，这次还在继续涨。</p>
+<h2>套餐速度略降，API 没受影响</h2>
+<p>Tibo 同时交代了代价。各套餐里，默认速度和快速速度都略有下降。团队正在快速调配大量算力来修复。他特别补了一句，API 没有问题。</p>
+<p>帖子没有给出采用量、流量或降速幅度的具体数字，判断只来自他本人的说法。用套餐的人这两天觉得 Astra 变慢，先不用怀疑自己的设置；走 API 的人按帖子说法不受这次影响。</p><h2>原文</h2><p>We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. <br><br>Speeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the API.</p>]]></content:encoded></item>
 <item><title>GPT-6.3 Astra 智能指数排第二，单任务成本约为榜首四分之一</title><link>/xnews/a/artificial-analysis-gpt63-astra-intelligence-index.html</link><guid>artificial-analysis-gpt63-astra-intelligence-index</guid><pubDate>Fri, 11 Dec 2026 19:14:56 +0000</pubDate><description>Artificial Analysis 12 月 11 日发帖评测 GPT-6.3 Astra：最高努力档智能指数 64 分，只落后 Claude Fable 5.2 一分，单任务成本 6.13 美元，对手是 26.54 美元。</description><content:encoded><![CDATA[<p>Artificial Analysis 12 月 11 日发帖，给 GPT-6.3 Astra 的定位很直接：它在 Artificial Analysis Intelligence Index 里排第二，只落后 Claude Fable 5.2 一分，单任务成本却低到约四分之一。</p>
 <h2>64 分，夹在 65 分和 62 分之间</h2>
 <p>最高努力档下，GPT-6.3 Astra 比 GPT-6.2 Astra 高 2 分，拿到 64 分。前面只有 Claude Fable 5.2 的 65 分，后面是 Gemini 4 Neon 的 62 分。</p>

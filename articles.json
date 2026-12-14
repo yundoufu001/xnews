@@ -1,5 +1,12 @@
 [
  {
+  "id": "openai-gpt63-astra-adoption-speed-degraded",
+  "title": "GPT-6.3 Astra 采用速度前所未有，套餐速度略有下降",
+  "dek": "OpenAI 员工 Tibo 12 月 12 日发帖称 GPT-6.3 Astra 采用速度前所未有，流量越过往常峰值还在涨，套餐的默认与快速速度略有下降，API 无问题。",
+  "author": "Tibo",
+  "date": "2026-12-12"
+ },
+ {
   "id": "artificial-analysis-gpt63-astra-intelligence-index",
   "title": "GPT-6.3 Astra 智能指数排第二，单任务成本约为榜首四分之一",
   "dek": "Artificial Analysis 12 月 11 日发帖评测 GPT-6.3 Astra：最高努力档智能指数 64 分，只落后 Claude Fable 5.2 一分，单任务成本 6.13 美元，对手是 26.54 美元。",
