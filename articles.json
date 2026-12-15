@@ -1,5 +1,26 @@
 [
  {
+  "id": "openai-preserving-human-understanding-limits",
+  "title": "OpenAI 公开谈人类理解给 AI 能力设限，不追求完全递归自我改进",
+  "dek": "OpenAI 12 月 14 日发帖分享当前思考：人类理解的边界应当给 AI 能力设限，公司正在让模型的工作更容易理解和评估，保持人的问责，并让研究继续由人主导。",
+  "author": "OpenAI",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "openai-skydive-chatgpt-computer-control",
+  "title": "OpenAI 推出 Skydive，说话或打字就能指挥 ChatGPT 操作电脑",
+  "dek": "OpenAI 12 月 14 日发布 Skydive：用户开口说或打字下指令，ChatGPT 就在电脑上执行。当天先向 macOS 桌面应用的 Pro 用户（欧洲经济区、英国、瑞士除外）和各地的 Business Premium 用户开放。",
+  "author": "OpenAI",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "sean-frank-ridge-wallet-ten-years-advice",
+  "title": "Ridge Wallet 十年营收十亿，Sean Frank 给下一代创业者的五条建议",
+  "dek": "Sean Frank 12 月 14 日发长帖复盘：创办公司十年，电商品牌 RIDGE WALLET 累计营收十亿。他给下一代创业者五条建议，先把钱落袋、尽早正规化、想要家庭就趁早、学会法律系统、只做镇上最富的人。",
+  "author": "Sean Frank",
+  "date": "2026-12-14"
+ },
+ {
   "id": "openai-gpt63-astra-adoption-speed-degraded",
   "title": "GPT-6.3 Astra 采用速度前所未有，套餐速度略有下降",
   "dek": "OpenAI 员工 Tibo 12 月 12 日发帖称 GPT-6.3 Astra 采用速度前所未有，流量越过往常峰值还在涨，套餐的默认与快速速度略有下降，API 无问题。",
