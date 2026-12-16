@@ -1,5 +1,26 @@
 [
  {
+  "id": "anthropic-agent-teams-research-500x",
+  "title": "Anthropic 智能体工时一年涨约 500 倍，研究员中位数同时带 10 个智能体",
+  "dek": "Anthropic Institute 发新报告，讲智能体团队怎样改变公司内部的研究方式。2025 年末以来，智能体在 Anthropic 的工作小时数涨了约 500 倍，公司公开内部消息里 99% 现在写给智能体或由智能体写出。",
+  "author": "Anthropic",
+  "date": "2026-12-15"
+ },
+ {
+  "id": "anthropic-economic-index-productivity-20pct",
+  "title": "Anthropic 经济指数：AI 暴露行业生产率自 2022 年涨 20%，低暴露行业只有 3%",
+  "dek": "Anthropic Economic Index 新报告问 AI 至今怎样改变了工作。美国的数据里，软件、银行这类 AI 暴露较高的行业，劳动者生产率自 2022 年以来提高了 20%，暴露较低的行业同期只有 3%。",
+  "author": "Anthropic",
+  "date": "2026-12-15"
+ },
+ {
+  "id": "anthropic-openai-meta-disrupt-deceptive-recruitment",
+  "title": "Anthropic、OpenAI、Meta 联手打掉一场欺骗性招募活动，目标是给俄罗斯对乌战争拉人",
+  "dek": "三家公司共同披露，他们打掉了一场活动的关联动作：有人用欺骗手段招募外国公民，去支持俄罗斯对乌克兰的战争。三家把这场行动怎样用过各自的服务写在了一起公开。",
+  "author": "Anthropic",
+  "date": "2026-12-15"
+ },
+ {
   "id": "openai-preserving-human-understanding-limits",
   "title": "OpenAI 公开谈人类理解给 AI 能力设限，不追求完全递归自我改进",
   "dek": "OpenAI 12 月 14 日发帖分享当前思考：人类理解的边界应当给 AI 能力设限，公司正在让模型的工作更容易理解和评估，保持人的问责，并让研究继续由人主导。",
