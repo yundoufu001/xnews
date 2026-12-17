@@ -1,5 +1,19 @@
 [
  {
+  "id": "openai-enterprise-signals-frontier-firms-7x-agents",
+  "title": "前沿企业的团队常用 AI 智能体操作浏览器和电脑，可能性是普通企业的 7 倍",
+  "dek": "OpenAI 最新一期 Enterprise Signals 报告给了这个对比。报告讲领先公司怎样用 AI，也讲企业怎样为 2027 年做准备。",
+  "author": "OpenAI",
+  "date": "2026-12-15"
+ },
+ {
+  "id": "openai-gpt6-cyber-dynamic-weird-machine-programming",
+  "title": "GPT-6 Cyber 边跑边改利用代码，在高负载 NGINX 测试服务器上稳定拿到代码执行",
+  "dek": "OpenAI 说，同一条件下原始脚本失败了，GPT-6 Cyber 靠运行中调整利用方式稳定成功。他们把这套做法叫 dynamic weird machine programming，模型盯着目标的运行状态，现场给这个目标定制利用代码。",
+  "author": "OpenAI",
+  "date": "2026-12-15"
+ },
+ {
   "id": "anthropic-agent-teams-research-500x",
   "title": "Anthropic 智能体工时一年涨约 500 倍，研究员中位数同时带 10 个智能体",
   "dek": "Anthropic Institute 发新报告，讲智能体团队怎样改变公司内部的研究方式。2025 年末以来，智能体在 Anthropic 的工作小时数涨了约 500 倍，公司公开内部消息里 99% 现在写给智能体或由智能体写出。",
