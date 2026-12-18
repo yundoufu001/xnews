@@ -1,5 +1,26 @@
 [
  {
+  "id": "anthropic-claude-conjectures-biology-grants",
+  "title": "Anthropic 放出 Claude 猜想集，拿出最高 1 亿美元请科学家去验证",
+  "dek": "Dario Amodei 说，Claude 智能体在 DNA 等数据里挖出了数万条研究想法，团队挑出证据较强的公开，并提供最高 1 亿美元资助与 Claude 额度，邀请科学界独立验证。",
+  "author": "Dario Amodei",
+  "date": "2026-12-17"
+ },
+ {
+  "id": "google-gemini-live-duplex-1-full-duplex",
+  "title": "Gemini Live Duplex 1 发布，能边看边听边说",
+  "dek": "Google DeepMind 的 Philipp Schmid 说，新模型是他们首个全双工音视频模型，看、听、说同时进行，在 Artificial Analysis 语音到语音指数上排第一。",
+  "author": "Philipp Schmid",
+  "date": "2026-12-17"
+ },
+ {
+  "id": "openai-first-public-benefit-impact-report",
+  "title": "OpenAI 发布首份公共利益影响报告",
+  "dek": "OpenAI 说，这是他们的第一份公共利益影响报告，围绕四个目标汇报进展，之后每年发布一次。",
+  "author": "OpenAI",
+  "date": "2026-12-17"
+ },
+ {
   "id": "openai-enterprise-signals-frontier-firms-7x-agents",
   "title": "前沿企业的团队常用 AI 智能体操作浏览器和电脑，可能性是普通企业的 7 倍",
   "dek": "OpenAI 最新一期 Enterprise Signals 报告给了这个对比。报告讲领先公司怎样用 AI，也讲企业怎样为 2027 年做准备。",
