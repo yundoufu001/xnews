@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rauch：Vercel Workflows 现在能装下无限长的智能体运行序列</title><style>body{font-family:Georgia,"Songti SC",serif;max-width:720px;margin:0 auto;padding:24px 18px 60px;color:#1a1a1a;background:#fdfcf9;line-height:1.85}
+article{border-top:3px solid #111;padding-top:8px;margin-bottom:48px}h1{font-size:25px;line-height:1.4}h2{font-size:19px;margin-top:28px}
+.dek{color:#555}.meta{color:#888;font-size:13px}figure img{max-width:100%}figcaption{color:#888;font-size:12px}
+a{color:#0b5cad}.src a{word-break:break-all}.orig{color:#444;font-size:14px}.hd{color:#888;font-size:13px;letter-spacing:2px}
+.card{border-top:1px solid #ddd;padding:14px 0}.card h3{margin:4px 0;font-size:19px}.card p{margin:4px 0;color:#555}</style></head><body><p class="hd">海外长文 · 中文改写</p><article><h1>Rauch：Vercel Workflows 现在能装下无限长的智能体运行序列</h1>
+<p class="dek">Guillermo Rauch 12 月 17 日发帖说，Vercel Workflows 现在能捕获无限复杂、无限长的序列，智能体运行就是典型例子。他拿自己第一个 Workflow 应用举例，那是一场 AI 模型之间永不停的国际象棋锦标赛，每一步棋建模成一个 step。新的 QuickJS 快照技术让一局棋理论上可以有无限步，零开销。</p>
+<p class="meta">Guillermo Rauch（@rauchg）· 原帖 2026-12-17T23:55:29+00:00 · 收录 2026-12-19T08:35:00+08:00</p>
+<p>Guillermo Rauch 12 月 17 日发帖，讲 Vercel Workflows 的新能力：它现在能捕获无限复杂、无限长的序列，智能体运行就是他举的例子。</p>
+<h2>第一个应用是永不停的模型棋赛</h2>
+<p>Rauch 拿自己的第一个 Workflow 应用说明这件事。http://chess-loop.vercel.app 是一场 AI 模型之间的国际象棋锦标赛，设计上永不停。每一步棋被建模成一个 step。</p>
+<h2>QuickJS 快照让步数理论上无限</h2>
+<p>新技术叫 QuickJS 快照。Rauch 说，有了它，一局棋理论上可以由无限步组成，开销为零。他还顺手开了个玩笑，说可以想想一盘无限的残局。</p>
+<p>这里的限定词要看清：无限是理论上的说法，帖子里没有给实测的步数上限或开销数据。</p>
+<h2>他看重的是耐久</h2>
+<p>Rauch 说他喜欢这个小应用，因为它是对耐久的真实检验。他的原话逻辑很直白：LLM 调用会失败，电脑会死，函数会崩，但这个应用靠 Workflows 一直跑下去。</p>
+<p>他还提到基础设施变快了。团队把 step 之间的延迟和启动开销都压了下去，他强调耐久性一点没牺牲。帖子里同样没有附具体数字。</p>
+<h2>入口在 Workflow SDK</h2>
+<p>帖子最后给了试用入口 http://workflow-sdk.dev 。手里有长流程智能体的人，可以先拿一个会中途失败的任务去试：调用挂了、函数崩了之后，它能不能自己接着跑，这正是 Rauch 这篇帖子真正想让人验的东西。</p>
+<figure><img src="https://video.twimg.com/amplify_video/2133711335229906944/vid/avc1/2660x1700/4fkCEUJpXgU3e0V_.mp4?tag=29" alt="原帖配图" loading="lazy"><figcaption>原文附带一段约 40 秒视频；未核验其与具体段落的对应关系，不描述视频内容。</figcaption></figure>
+<p class="src">原文：<a href="https://x.com/rauchg/status/2133712718234583402">https://x.com/rauchg/status/2133712718234583402</a></p>
+<details><summary>英文原文（完整保留）</summary><p class="orig">Vercel Workflows can now capture infinitely complex and long sequences, like agent runs.<br><br>http://chess-loop.vercel.app was my first Workflow app. It&#x27;s a perpetual chess tournament between AI models. Each turn is modeled as a step.<br><br>With our new QuickJS snapshotting tech, a match can now in theory be made of infinite steps, with zero overhead 😁 (imagine an infinite ♟️ end-game!)<br><br>I love this little app because it&#x27;s a true test of durability. LLM calls can fail. Computers can die. Functions can crash. But it runs forever, thanks to Workflows. It&#x27;s also helped me appreciate just how much faster the infra has gotten… the team has crushed intra-step latency as well as startup overhead, with zero durability sacrifices.<br><br>Try out Workflow SDK: http://workflow-sdk.dev.</p></details>
+</article></body></html>

@@ -1,5 +1,26 @@
 [
  {
+  "id": "anthropic-flashprove-30x-efficient",
+  "title": "Anthropic 更新 FlashProve，效率最高提升 30 倍，还能证明防护措施用过",
+  "dek": "Anthropic 12 月 18 日宣布更新 FlashProve。这是它做可证明推理的原型工具，用来核验模型服务商跑的到底是不是它声称的那个模型。新版效率最高提升 30 倍，能证明防护措施已经应用，还能让模型架构保持不公开。",
+  "author": "Anthropic",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "gemini-helium-same-price-fewer-tokens",
+  "title": "Gemini Helium 上线，价格和 Hydrogen 一样，输出 token 少约 40%",
+  "dek": "Philipp Schmid 12 月 18 日宣布 Gemini Helium 开始推出。它接替 Gemini Hydrogen，价格不变，每 100 万 token 仍是 1.50 美元和 7.50 美元两档，带 5 个思考等级，minimal 档回归。官方称它用少约 40% 的输出 token 达到 Hydrogen 的智能水平，编码任务最快 2 倍。",
+  "author": "Philipp Schmid",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "rauch-vercel-workflows-quickjs-snapshotting",
+  "title": "Rauch：Vercel Workflows 现在能装下无限长的智能体运行序列",
+  "dek": "Guillermo Rauch 12 月 17 日发帖说，Vercel Workflows 现在能捕获无限复杂、无限长的序列，智能体运行就是典型例子。他拿自己第一个 Workflow 应用举例，那是一场 AI 模型之间永不停的国际象棋锦标赛，每一步棋建模成一个 step。新的 QuickJS 快照技术让一局棋理论上可以有无限步，零开销。",
+  "author": "Guillermo Rauch",
+  "date": "2026-12-17"
+ },
+ {
   "id": "anthropic-claude-conjectures-biology-grants",
   "title": "Anthropic 放出 Claude 猜想集，拿出最高 1 亿美元请科学家去验证",
   "dek": "Dario Amodei 说，Claude 智能体在 DNA 等数据里挖出了数万条研究想法，团队挑出证据较强的公开，并提供最高 1 亿美元资助与 Claude 额度，邀请科学界独立验证。",
