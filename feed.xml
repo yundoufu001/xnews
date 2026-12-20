@@ -1,5 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>海外长文 · 中文改写</title><link>/xnews/</link><description>海外优质长文的中文改写，附原文链接。</description>
+<item><title>LeCun 澄清莫拉维克悖论：他说的是大模型局限，没看衰数学、代码和问答</title><link>/xnews/a/lecun-moravec-paradox-llm-limits.html</link><guid>lecun-moravec-paradox-llm-limits</guid><pubDate>Sat, 19 Dec 2026 20:27:36 +0000</pubDate><description>Yann LeCun 12 月 19 日发帖澄清，他一直讲的是莫拉维克悖论，机器人学家 Hans Moravec 在 1988 年提出这个说法。他强调，这话不等于说大模型没用，他讲的是大模型的局限，也没有看衰大模型做数学、代码和问答。</description><content:encoded><![CDATA[<p>Yann LeCun 12 月 19 日发帖，给自己一直讲的观点正名。他讲的是莫拉维克悖论，机器人学家 Hans Moravec 在 <strong>1988 年</strong>提出这个说法。</p>
+<h2>现实世界比 token 序列难处理</h2>
+<p>LeCun 说，机器人学和计算机视觉的研究者几十年前就知道，物理世界又乱又难对付，比离散的 token 序列难处理得多。语言、数学、代码都属于这种离散序列。</p>
+<p>在离散序列上管用的办法，放到真实世界里就没那么管用了。生成式大模型就是他举的例子。真实世界的输入是高维的、连续的、带噪声的，和 token 序列完全是两类东西。</p>
+<h2>他特意划清的界线</h2>
+<p>LeCun 说，这一直是他的观点。他特意补了一句，这话不等于说大模型没用，他讲的是大模型的局限。</p>
+<p>他最后把话说得很硬。谁要是以为他对大模型下过更宽泛的批评，或者以为他看衰大模型做数学、代码和问答，谁就理解错了。</p>
+<p>读他这类观点时，可以先分清输入是哪一类。离散的 token 序列是一类，连续带噪声的真实世界信号是另一类，他批评的范围只落在后一类上。</p><h2>原文</h2><p>What I&#x27;m talking about here is the Moravec Paradox, which roboticist Hans Moravec formulated in 1988.<br><br>Roboticist and computer vision researchers have known for decades that the physical world is messy and much harder to deal with than discrete token sequences like language, math, or code.<br><br>What works for discrete token sequences (generative LLMs) don&#x27;t work that well for real-world, high-dimensional, continuous, noisy inputs.<br> <br>That has been my point all along. <br>It is *not* a claim that LLMs are useless. <br>It is a statement about their limitations.<br><br>If you think I made a more general critique of LLM and bet against them for math, coding and question answering, you are wrong.</p>]]></content:encoded></item>
+<item><title>OpenAI 模型 28 小时写出 Kimi-K3 内核，摸到 Etched 芯片预估性能上限的 97%</title><link>/xnews/a/openai-etched-kimi-k3-kernel-97pct.html</link><guid>openai-etched-kimi-k3-kernel-97pct</guid><pubDate>Fri, 18 Dec 2026 22:30:17 +0000</pubDate><description>OpenAI 12 月 18 日发帖说，它和 Etched 合作时，自家模型从零写了一个 Kimi-K3 MLA 内核，28 小时内优化到预估性能上限的 97%。跑的还是 Etched 的定制芯片架构，这个架构不在模型的训练数据里。</description><content:encoded><![CDATA[<p>OpenAI 12 月 18 日发帖，讲了一次和芯片公司 Etched 的合作。干活的是 OpenAI 自家的模型，目标是一个 Kimi-K3 MLA 内核。</p>
+<h2>28 小时，从零写到 97%</h2>
+<p>模型从零开始写这个内核，优化也自己做，整件事用了 <strong>28 小时</strong>。最后摸到的是预估性能上限的 <strong>97%</strong>。</p>
+<p>两个限定词得看清。上限是预估值，97% 是拿这个预估值算出来的。跑内核的硬件是 Etched 的定制芯片架构，OpenAI 特意说明，这个架构不在模型的训练数据里。换句话说，模型面对的是一套它没见过的硬件。</p>
+<h2>OpenAI 想说明什么</h2>
+<p>OpenAI 把这件事定性为早期结果。它认为，这说明 AI 能加速新硬件的开发，也能帮着提高运行 AI 本身的那套基础设施的性能。</p>
+<p>官方长文在 https://openai.com/index/faster-inference-with-etched/ 。手里有新硬件要适配的人，可以先看这篇里内核是怎么写出来、怎么优化的，再判断这套路子能不能搬到自家芯片上。</p><h2>原文</h2><p>Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.<br><br>These early results demonstrate how AI can accelerate development for new hardware and help improve the performance of the infrastructure used to run AI itself.<br><br>https://openai.com/index/faster-inference-with-etched/</p>]]></content:encoded></item>
+<item><title>OpenAI 发布 GPT-Live-1-2，语音模型能同时听、说和看</title><link>/xnews/a/openai-gpt-live-1-2-voice-video.html</link><guid>openai-gpt-live-1-2-voice-video</guid><pubDate>Fri, 18 Dec 2026 16:21:59 +0000</pubDate><description>OpenAI 12 月 18 日发帖介绍 GPT-Live-1-2，称这个语音模型能同时听、说和看。新版带来实时视频、屏幕共享、更强的推理与指令跟随，ChatGPT 里还多了 15 种新声音，各种语言的口音也更自然。</description><content:encoded><![CDATA[<p>OpenAI 12 月 18 日发帖，介绍新语音模型 GPT-Live-1.2。它给这个模型的定位很直白，能同时听、说和看。</p>
+<h2>看见的东西可以直接聊</h2>
+<p>新版加了实时视频，用户看到什么，就能开口聊什么。屏幕共享也一起来了，用户可以把手机上正在发生的事给它看。</p>
+<p>帖子里还提到两项能力变化，推理和指令跟随都比之前强。强多少，帖子没有给数字，也没有附评测。</p>
+<h2>15 种新声音，口音更自然</h2>
+<p>ChatGPT 里新增了 <strong>15 种</strong>声音。OpenAI 还说，各种语言的口音听起来更自然了。</p>
+<p>官方介绍页在 https://openai.com/index/introducing-gpt-live-1-2/ 。想试的人可以先拿一件眼前的事开聊，比如对着摄像头问它看见了什么，再看它答得对不对，指令跟得住跟不住。</p><h2>原文</h2><p>A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings:<br><br>- Live video to talk about what you’re seeing<br><br>- Better reasoning and instruction following<br><br>- Screen sharing to show what’s happening on your phone<br><br>- 15 new voices in ChatGPT and more natural accents across languages<br><br>https://openai.com/index/introducing-gpt-live-1-2/</p>]]></content:encoded></item>
 <item><title>Anthropic 更新 FlashProve，效率最高提升 30 倍，还能证明防护措施用过</title><link>/xnews/a/anthropic-flashprove-30x-efficient.html</link><guid>anthropic-flashprove-30x-efficient</guid><pubDate>Fri, 18 Dec 2026 17:59:56 +0000</pubDate><description>Anthropic 12 月 18 日宣布更新 FlashProve。这是它做可证明推理的原型工具，用来核验模型服务商跑的到底是不是它声称的那个模型。新版效率最高提升 30 倍，能证明防护措施已经应用，还能让模型架构保持不公开。</description><content:encoded><![CDATA[<p>Anthropic 12 月 18 日发帖，宣布更新 FlashProve。它是 Anthropic 做可证明推理的原型工具，用途很具体：帮人核验一家模型服务商实际运行的，到底是不是它对外声称的那个模型。</p>
 <h2>效率最高提升 30 倍</h2>
 <p>Anthropic 给出的数字是<strong>最高 30 倍</strong>。帖子里没有展开这个倍数是怎么测出来的，也没有给对比的基准版本，读者只能先把 30 倍当作官方自述的上限。</p>

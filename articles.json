@@ -1,5 +1,26 @@
 [
  {
+  "id": "lecun-moravec-paradox-llm-limits",
+  "title": "LeCun 澄清莫拉维克悖论：他说的是大模型局限，没看衰数学、代码和问答",
+  "dek": "Yann LeCun 12 月 19 日发帖澄清，他一直讲的是莫拉维克悖论，机器人学家 Hans Moravec 在 1988 年提出这个说法。他强调，这话不等于说大模型没用，他讲的是大模型的局限，也没有看衰大模型做数学、代码和问答。",
+  "author": "Yann LeCun",
+  "date": "2026-12-19"
+ },
+ {
+  "id": "openai-etched-kimi-k3-kernel-97pct",
+  "title": "OpenAI 模型 28 小时写出 Kimi-K3 内核，摸到 Etched 芯片预估性能上限的 97%",
+  "dek": "OpenAI 12 月 18 日发帖说，它和 Etched 合作时，自家模型从零写了一个 Kimi-K3 MLA 内核，28 小时内优化到预估性能上限的 97%。跑的还是 Etched 的定制芯片架构，这个架构不在模型的训练数据里。",
+  "author": "OpenAI",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "openai-gpt-live-1-2-voice-video",
+  "title": "OpenAI 发布 GPT-Live-1-2，语音模型能同时听、说和看",
+  "dek": "OpenAI 12 月 18 日发帖介绍 GPT-Live-1-2，称这个语音模型能同时听、说和看。新版带来实时视频、屏幕共享、更强的推理与指令跟随，ChatGPT 里还多了 15 种新声音，各种语言的口音也更自然。",
+  "author": "OpenAI",
+  "date": "2026-12-18"
+ },
+ {
   "id": "anthropic-flashprove-30x-efficient",
   "title": "Anthropic 更新 FlashProve，效率最高提升 30 倍，还能证明防护措施用过",
   "dek": "Anthropic 12 月 18 日宣布更新 FlashProve。这是它做可证明推理的原型工具，用来核验模型服务商跑的到底是不是它声称的那个模型。新版效率最高提升 30 倍，能证明防护措施已经应用，还能让模型架构保持不公开。",
