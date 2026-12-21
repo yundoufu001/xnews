@@ -22,6 +22,7 @@ document.getElementById('load').onclick = function () {
   document.head.appendChild(s);
   var el = document.createElement('datasette-lite');
   el.setAttribute('src', 'xnews.db');
+  el.setAttribute('service-worker', 'datasette-lite/sw.js');
   el.setAttribute('path', '/xnews/articles?_facet=author&_facet=date&_sort_desc=date');
   el.addEventListener('datasette-ready', function () {
     st.textContent = '已加载，用时 ' + ((performance.now() - t0) / 1000).toFixed(1) + ' 秒';
