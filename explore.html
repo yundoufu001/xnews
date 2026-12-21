@@ -11,6 +11,7 @@ button{font-size:16px;padding:10px 22px;cursor:pointer}datasette-lite{display:bl
 <p><button id="load">加载检索</button> <span id="st"></span></p><div id="box"></div>
 <p class="meta"><a href="index.html">回首页</a> · <a href="archive.html">归档</a></p>
 <script>
+if (location.hash === '#auto') window.addEventListener('load', function () { document.getElementById('load').click(); });
 document.getElementById('load').onclick = function () {
   var t0 = performance.now(), st = document.getElementById('st');
   this.disabled = true; st.textContent = '加载中…';
