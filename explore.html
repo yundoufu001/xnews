@@ -1,35 +1,50 @@
-<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>档案检索 · 海外长文 · 中文改写</title><style>body{font-family:Georgia,"Songti SC",serif;max-width:720px;margin:0 auto;padding:24px 18px 60px;color:#1a1a1a;background:#fdfcf9;line-height:1.85}
-article{border-top:3px solid #111;padding-top:8px;margin-bottom:48px}h1{font-size:25px;line-height:1.4}h2{font-size:19px;margin-top:28px}
-.dek{color:#555}.meta{color:#888;font-size:13px}figure img{max-width:100%}figcaption{color:#888;font-size:12px}
-a{color:#0b5cad}.src a{word-break:break-all}.orig{color:#444;font-size:14px}.hd{color:#888;font-size:13px;letter-spacing:2px}
-.card{border-top:1px solid #ddd;padding:14px 0}.card h3{margin:4px 0;font-size:19px}.card p{margin:4px 0;color:#555}
-button{font-size:16px;padding:10px 22px;cursor:pointer}datasette-lite{display:block;height:80vh;width:100%}*{box-sizing:border-box}body{overflow-wrap:break-word}</style></head><body>
-<p class="hd">海外长文 · 中文改写</p><h1>档案检索</h1>
-<p>全部收录文章可按作者、日期筛选，标题与正文全文检索。检索在你自己的浏览器里运行，不经过服务器。</p>
-<p>首次加载需下载约 10MB 运行时，移动网络请留意流量。加载失败（部分隐私模式禁用 service worker）时，可改看<a href="archive.html">归档页</a>，或到 <a href="https://lite.datasette.io/?url=https://yundoufu001.github.io/xnews/xnews.db">Datasette Lite</a> 打开同一份数据。</p>
-<p><button id="load">加载检索</button> <span id="st"></span></p><div id="box"></div>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>档案检索 · 海外长文 · 中文改写</title>
+<style>
+body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;background:#faf9f7;color:#1c1a17}
+main{max-width:860px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:24px;margin:0 0 6px}.sub{color:#6b655c;font-size:14px;margin-bottom:18px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+input,select{font-size:16px;padding:10px 12px;border:1px solid #d8d2c8;border-radius:10px;background:#fff}
+input{flex:1;min-width:200px}
+#count{color:#6b655c;font-size:14px;margin:8px 0 14px}
+.card{background:#fff;border:1px solid #e7e2d9;border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.card a{color:#1c1a17;text-decoration:none;font-weight:650;font-size:17px;line-height:1.45}
+.meta{color:#8a8378;font-size:13px;margin:5px 0}.dek{color:#45403a;font-size:14px;line-height:1.6}
+mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
+</style></head><body><main>
+<h1>XNews 档案检索</h1>
+<div class="sub" id="sub">全文在浏览器本地查，数据文件约 100KB。</div>
+<div class="bar">
+<input id="q" type="search" placeholder="搜标题、作者或全文，如 Datasette" autocomplete="off">
+<select id="author"><option value="">全部作者</option></select>
+<select id="sort"><option value="desc">日期新→旧</option><option value="asc">日期旧→新</option></select>
+</div>
+<div id="count">加载中…</div><div id="list"></div>
 <p class="meta"><a href="index.html">回首页</a> · <a href="archive.html">归档</a></p>
+</main>
 <script>
-if (location.hash === '#auto') window.addEventListener('load', function () { document.getElementById('load').click(); });
-document.getElementById('load').onclick = function () {
-  var t0 = performance.now(), st = document.getElementById('st');
-  this.disabled = true; st.textContent = '加载中…';
-  var s = document.createElement('script');
-  s.type = 'module';
-  s.src = 'https://unpkg.com/datasette-lite@0.1.0-alpha.1/dist/datasette-lite.js';
-  s.onerror = function () { st.textContent = '组件加载失败，请改看归档页。'; };
-  document.head.appendChild(s);
-  var el = document.createElement('datasette-lite');
-  el.setAttribute('src', 'xnews.db');
-  el.setAttribute('service-worker', 'datasette-lite/sw.js');
-  el.setAttribute('path', '/xnews/articles?_facet=author&_facet=date&_sort_desc=date');
-  el.addEventListener('datasette-ready', function () {
-    st.textContent = '已加载，用时 ' + ((performance.now() - t0) / 1000).toFixed(1) + ' 秒';
-  });
-  el.addEventListener('datasette-error', function (e) {
-    st.textContent = '检索启动失败（' + (e.detail && e.detail.message || '未知错误') + '），请改看归档页。';
-  });
-  document.getElementById('box').appendChild(el);
-};
+let rows=[];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function hl(text,terms){let out=esc(text);for(const t of terms){if(!t)continue;out=out.replace(new RegExp(t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'),m=>'<mark>'+m+'</mark>')}return out}
+function render(){
+  const terms=$('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const author=$('author').value;
+  let out=rows.filter(r=>(!author||r.author===author)&&terms.every(t=>(r.title+' '+r.dek+' '+r.author+' '+r.body).toLowerCase().includes(t)));
+  out.sort((a,b)=>$('sort').value==='desc'?b.date.localeCompare(a.date):a.date.localeCompare(b.date));
+  $('count').textContent=out.length+' / '+rows.length+' 篇';
+  $('list').innerHTML=out.map(r=>'<article class="card"><a href="'+esc(r.url)+'">'+hl(r.title,terms)+'</a><div class="meta">'+esc(r.author)+' · '+esc(r.date)+'</div><div class="dek">'+hl(r.dek,terms)+'</div></article>').join('')||'<p>没有匹配的文章。</p>';
+}
+const t0=performance.now();
+fetch('articles-full.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
+  rows=data;
+  $('sub').textContent=rows.length+' 篇全文在浏览器本地查，数据文件约 100KB，加载用时 '+((performance.now()-t0)/1000).toFixed(2)+' 秒。';
+  const counts={};rows.forEach(r=>counts[r.author]=(counts[r.author]||0)+1);
+  Object.entries(counts).sort((a,b)=>b[1]-a[1]).forEach(([a,n])=>{const o=document.createElement('option');o.value=a;o.textContent=a+'（'+n+'）';$('author').appendChild(o)});
+  render();
+}).catch(e=>{$('count').textContent='数据加载失败：'+e.message});
+['q','author','sort'].forEach(id=>$(id).addEventListener('input',render));
 </script></body></html>
