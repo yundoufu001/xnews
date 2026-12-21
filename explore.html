@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>档案检索 · 海外长文 · 中文改写</title><style>body{font-family:Georgia,"Songti SC",serif;max-width:720px;margin:0 auto;padding:24px 18px 60px;color:#1a1a1a;background:#fdfcf9;line-height:1.85}
+article{border-top:3px solid #111;padding-top:8px;margin-bottom:48px}h1{font-size:25px;line-height:1.4}h2{font-size:19px;margin-top:28px}
+.dek{color:#555}.meta{color:#888;font-size:13px}figure img{max-width:100%}figcaption{color:#888;font-size:12px}
+a{color:#0b5cad}.src a{word-break:break-all}.orig{color:#444;font-size:14px}.hd{color:#888;font-size:13px;letter-spacing:2px}
+.card{border-top:1px solid #ddd;padding:14px 0}.card h3{margin:4px 0;font-size:19px}.card p{margin:4px 0;color:#555}
+button{font-size:16px;padding:10px 22px;cursor:pointer}datasette-lite{display:block;height:80vh;width:100%}</style></head><body>
+<p class="hd">海外长文 · 中文改写</p><h1>档案检索</h1>
+<p>全部收录文章可按作者、日期筛选，标题与正文全文检索。检索在你自己的浏览器里运行，不经过服务器。</p>
+<p>首次加载需下载约 10MB 运行时，移动网络请留意流量。加载失败（部分隐私模式禁用 service worker）时，可改看<a href="archive.html">归档页</a>，或到 <a href="https://lite.datasette.io/?url=https://yundoufu001.github.io/xnews/xnews.db">Datasette Lite</a> 打开同一份数据。</p>
+<p><button id="load">加载检索</button> <span id="st"></span></p><div id="box"></div>
+<p class="meta"><a href="index.html">回首页</a> · <a href="archive.html">归档</a></p>
+<script>
+document.getElementById('load').onclick = function () {
+  var t0 = performance.now(), st = document.getElementById('st');
+  this.disabled = true; st.textContent = '加载中…';
+  var s = document.createElement('script');
+  s.type = 'module';
+  s.src = 'https://unpkg.com/datasette-lite@0.1.0-alpha.1/dist/datasette-lite.js';
+  s.onerror = function () { st.textContent = '组件加载失败，请改看归档页。'; };
+  document.head.appendChild(s);
+  var el = document.createElement('datasette-lite');
+  el.setAttribute('src', 'xnews.db');
+  el.setAttribute('path', '/xnews/articles?_facet=author&_facet=date&_sort_desc=date');
+  el.addEventListener('datasette-ready', function () {
+    st.textContent = '已加载，用时 ' + ((performance.now() - t0) / 1000).toFixed(1) + ' 秒';
+  });
+  el.addEventListener('datasette-error', function (e) {
+    st.textContent = '检索启动失败（' + (e.detail && e.detail.message || '未知错误') + '），请改看归档页。';
+  });
+  document.getElementById('box').appendChild(el);
+};
+</script></body></html>
