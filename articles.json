@@ -1,5 +1,26 @@
 [
  {
+  "id": "levelsio-china-japan-directness",
+  "title": "levelsio 谈中日交往差异：中国人直接坦率，他在日本住了几个月却很孤独",
+  "dek": "荷兰创业者 levelsio 12 月 19 日发长帖说，按他的经历，去中国旅行比去日本舒服得多，原因之一是中国人日常直接坦率。他也写了中国创业圈里大公司克隆应用的一面，并把政治话题单独划开。",
+  "author": "@levelsio",
+  "date": "2026-12-19"
+ },
+ {
+  "id": "realpython-simonw-cookiecutter-template",
+  "title": "Real Python 转述 Simon Willison 的起项目习惯：同一套模板打底，有些项目只写 README",
+  "dek": "Real Python 12 月 19 日发帖转述 Simon Willison 的做法。把编码智能体丢进一个乱糟糟的项目，它会把那份乱也复制过去，所以他每个项目都从同一套 cookiecutter 模板开始。",
+  "author": "Real Python",
+  "date": "2026-12-19"
+ },
+ {
+  "id": "simonw-datasette-lite-web-component",
+  "title": "Simon Willison 把 Datasette Lite 打包成网页组件，任意网页都能嵌入",
+  "dek": "Simon Willison 12 月 20 日发帖说，他把 Datasette Lite 打包成了 `<datasette-lite>` 网页组件。Datasette Lite 是他的 Datasette Python 网页应用，靠 Pyodide 在 WebAssembly 里运行。",
+  "author": "Simon Willison",
+  "date": "2026-12-20"
+ },
+ {
   "id": "lecun-moravec-paradox-llm-limits",
   "title": "LeCun 澄清莫拉维克悖论：他说的是大模型局限，没看衰数学、代码和问答",
   "dek": "Yann LeCun 12 月 19 日发帖澄清，他一直讲的是莫拉维克悖论，机器人学家 Hans Moravec 在 1988 年提出这个说法。他强调，这话不等于说大模型没用，他讲的是大模型的局限，也没有看衰大模型做数学、代码和问答。",
