@@ -1,5 +1,26 @@
 [
  {
+  "id": "lecun-letter-senators-open-models-information-control",
+  "title": "LeCun 致信舒默与沃伦：AI 垄断的真正危险是少数公司控制信息入口",
+  "dek": "Yann LeCun 12 月 21 日公开致信参议员舒默和沃伦。他认为 AI 市场支配的危险在于少数不透明的公司借专有助手控制公众的信息来源，解法是高性能的自由开放基础模型。",
+  "author": "Yann LeCun",
+  "date": "2026-12-21"
+ },
+ {
+  "id": "noam-brown-gpt-ada-poker-bot-weekend",
+  "title": "Noam Brown 说 GPT-Ada 一个周末做出的扑克机器人，超过他六年博士研究",
+  "dek": "OpenAI 研究员 Noam Brown 12 月 21 日发长帖说，他花 6 年博士时间研究超人类扑克机器人，Voyager 计划里的 GPT-Ada 用一个周末做出了更强的版本，还自己找到了一条他早已放弃的研究路线。",
+  "author": "Noam Brown",
+  "date": "2026-12-21"
+ },
+ {
+  "id": "openai-voyager-gpt-ada-program",
+  "title": "OpenAI 推出 Voyager 计划，首个模型 GPT-Ada 先向企业和研究者开放",
+  "dek": "OpenAI 12 月 21 日宣布新计划 OpenAI Voyager，把下一轮 AI 能力跃升先开放给企业和研究者。计划里的第一个模型叫 GPT-Ada，早期测试已覆盖芯片设计、内核优化和粒子物理等领域。",
+  "author": "OpenAI",
+  "date": "2026-12-21"
+ },
+ {
   "id": "levelsio-china-japan-directness",
   "title": "levelsio 谈中日交往差异：中国人直接坦率，他在日本住了几个月却很孤独",
   "dek": "荷兰创业者 levelsio 12 月 19 日发长帖说，按他的经历，去中国旅行比去日本舒服得多，原因之一是中国人日常直接坦率。他也写了中国创业圈里大公司克隆应用的一面，并把政治话题单独划开。",
