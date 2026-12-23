@@ -1,5 +1,26 @@
 [
  {
+  "id": "deepmind-security-oversight-agent",
+  "title": "DeepMind 安全监督智能体：多数决定交给代码，成功攻击最多降到四分之一",
+  "dek": "Pushmeet Kohli 12 月 22 日分享 Google DeepMind 的安全监督智能体评估。它在智能体行动之前先管住动作，多数决定由代码做，AI 只在需要时介入。",
+  "author": "Pushmeet Kohli",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "mollick-jagged-frontier-map-opus-5-6",
+  "title": "Mollick 用 Opus 5.6 画参差前沿地图：806 个职业、5,327 项任务",
+  "dek": "Ethan Mollick 12 月 22 日发帖，讲他用 Opus 5.6 做的一件研究。AI 给 806 个职业的 5,327 项任务各编了日常版和更难版作业，做完又评完，拼出一张动态地图。",
+  "author": "Ethan Mollick",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "openai-chatgpt-financial-services-upgrade",
+  "title": "ChatGPT 金融服务版升级：GPT-6.3 Astra 配上公司筛选器和更全的内置数据",
+  "dek": "OpenAI 12 月 22 日宣布 ChatGPT for Financial Services 大升级。GPT-6.3 Astra 更强的金融推理，配上公司筛选器、更精确的金融搜索和更丰富的内置数据。",
+  "author": "OpenAI",
+  "date": "2026-12-22"
+ },
+ {
   "id": "lecun-letter-senators-open-models-information-control",
   "title": "LeCun 致信舒默与沃伦：AI 垄断的真正危险是少数公司控制信息入口",
   "dek": "Yann LeCun 12 月 21 日公开致信参议员舒默和沃伦。他认为 AI 市场支配的危险在于少数不透明的公司借专有助手控制公众的信息来源，解法是高性能的自由开放基础模型。",
