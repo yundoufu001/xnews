@@ -1,5 +1,26 @@
 [
  {
+  "id": "anthropic-claude-dark-matter-axion-search",
+  "title": "Anthropic 客座帖：Ben Safdi 用 Claude 在理论、计算和实验设计里找轴子",
+  "dek": "暗物质占了宇宙物质的大部分，人类还不知道它到底是什么。Anthropic 12 月 22 日发了一篇客座帖，Prof. Ben Safdi 讲他怎样用 Claude 寻找暗物质候选粒子轴子。",
+  "author": "Anthropic",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "fchollet-discrete-tokenization-mystery",
+  "title": "Chollet：离散分词好得不讲道理，从字节学要多花 7 到 10 倍算力",
+  "dek": "François Chollet 12 月 23 日发帖，说离散分词的效果好得不讲道理，是神经语言模型的一大谜。其他条件相同时，从字节学到同样的 BPB，要比从 token 学多花 7 到 10 倍算力。",
+  "author": "François Chollet",
+  "date": "2026-12-23"
+ },
+ {
+  "id": "openai-safety-cases-inference-jobs",
+  "title": "OpenAI：涉及推理的研究任务，现在都要有获批的安全案例覆盖",
+  "dek": "OpenAI 12 月 22 日宣布，内部每一项涉及推理的研究任务，现在都必须被一份获批的安全案例覆盖。安全案例要拿证据说明新工作负载和新能力的风险怎样控制。",
+  "author": "OpenAI",
+  "date": "2026-12-22"
+ },
+ {
   "id": "deepmind-security-oversight-agent",
   "title": "DeepMind 安全监督智能体：多数决定交给代码，成功攻击最多降到四分之一",
   "dek": "Pushmeet Kohli 12 月 22 日分享 Google DeepMind 的安全监督智能体评估。它在智能体行动之前先管住动作，多数决定由代码做，AI 只在需要时介入。",

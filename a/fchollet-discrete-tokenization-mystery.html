@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chollet：离散分词好得不讲道理，从字节学要多花 7 到 10 倍算力</title><style>body{font-family:Georgia,"Songti SC",serif;max-width:720px;margin:0 auto;padding:24px 18px 60px;color:#1a1a1a;background:#fdfcf9;line-height:1.85}
+article{border-top:3px solid #111;padding-top:8px;margin-bottom:48px}h1{font-size:25px;line-height:1.4}h2{font-size:19px;margin-top:28px}
+.dek{color:#555}.meta{color:#888;font-size:13px}figure img{max-width:100%}figcaption{color:#888;font-size:12px}
+a{color:#0b5cad}.src a{word-break:break-all}.orig{color:#444;font-size:14px}.hd{color:#888;font-size:13px;letter-spacing:2px}
+.card{border-top:1px solid #ddd;padding:14px 0}.card h3{margin:4px 0;font-size:19px}.card p{margin:4px 0;color:#555}</style></head><body><p class="hd">海外长文 · 中文改写</p><article><h1>Chollet：离散分词好得不讲道理，从字节学要多花 7 到 10 倍算力</h1>
+<p class="dek">François Chollet 12 月 23 日发帖，说离散分词的效果好得不讲道理，是神经语言模型的一大谜。其他条件相同时，从字节学到同样的 BPB，要比从 token 学多花 7 到 10 倍算力。</p>
+<p class="meta">François Chollet（@fchollet）· 原帖 2026-12-23T02:53:08+00:00 · 收录 2026-12-24T08:35:00+08:00</p>
+<p>François Chollet 12 月 23 日发帖，谈离散分词（discrete tokenization）。他说，分词的效果好得不讲道理，这是神经语言模型的一大谜。</p>
+<p>他的疑问很直白。Transformer 学模式的本事不差，人会自然指望它直接从原始字节序列里学。它确实学得了，问题出在代价：其他条件相同时，从字节学到一个给定的 BPB，要比从 token 学多花 <strong>7 到 10 倍算力</strong>。</p>
+<p>Chollet 说，分词明明这么简单，差距却大得离谱。按信息论规则把数据切成离散符号，里面像是有什么神奇的东西。他还把这种切法和学出来的向量摆在一起对照。</p>
+<p>帖子最后留了一个问号。要是这个神奇的原理能推广到第一层之外呢？</p>
+<p>做模型架构的人可以把这组倍数记在账上：砍掉分词、改喂字节，算力预算先按 7 到 10 倍估。帖子没有给出这组倍数的实验出处，也没有展开第一层之外怎样推广。</p>
+
+<p class="src">原文：<a href="https://x.com/fchollet/status/2135569365575844226">https://x.com/fchollet/status/2135569365575844226</a></p>
+<details><summary>英文原文（完整保留）</summary><p class="orig">The unreasonable effectiveness of discrete tokenization is one of the great mysteries of neural language models.<br><br>Transformers are pretty good at learning patterns, so you&#x27;d expect them to be able to learn from raw byte sequences, right? And sure, they can, but in practice it takes 7-10x more compute to reach a given BPB from bytes than from tokens, everything else being equal.<br><br>Pretty crazy gap given how simple tokenization is. There is really something magical about chunking data into discrete symbols based on information theoretical rules (as opposed to learned vectors).<br><br>Now what if... this magical principle could be generalized... beyond the first layer? 🤔</p></details>
+</article></body></html>
