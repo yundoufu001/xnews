@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rauch：Vercel 本周部署量是去年同期 7 倍，上线等待中位数从 4.24 秒降到 1.66 秒</title><style>body{font-family:Georgia,"Songti SC",serif;max-width:720px;margin:0 auto;padding:24px 18px 60px;color:#1a1a1a;background:#fdfcf9;line-height:1.85}
+article{border-top:3px solid #111;padding-top:8px;margin-bottom:48px}h1{font-size:25px;line-height:1.4}h2{font-size:19px;margin-top:28px}
+.dek{color:#555}.meta{color:#888;font-size:13px}figure img{max-width:100%}figcaption{color:#888;font-size:12px}
+a{color:#0b5cad}.src a{word-break:break-all}.orig{color:#444;font-size:14px}.hd{color:#888;font-size:13px;letter-spacing:2px}
+.card{border-top:1px solid #ddd;padding:14px 0}.card h3{margin:4px 0;font-size:19px}.card p{margin:4px 0;color:#555}</style></head><body><p class="hd">海外长文 · 中文改写</p><article><h1>Rauch：Vercel 本周部署量是去年同期 7 倍，上线等待中位数从 4.24 秒降到 1.66 秒</h1>
+<p class="dek">Guillermo Rauch 12 月 24 日公布 Vercel 的一周数据：部署量是去年同期的 7 倍，构建完成后到上线的等待时间却全面缩短，中位数降 61%，p99 降 68%。</p>
+<p class="meta">Guillermo Rauch（@rauchg）· 原帖 2026-12-24T23:18:07+00:00 · 收录 2026-12-25T08:40:00+08:00</p>
+<p>Guillermo Rauch 12 月 24 日公布了 Vercel 的一周数据。本周处理的部署量是去年同期的 <strong>7 倍</strong>。他特意补了一句，这还是在 Opus 4.5 刚发布不久的时候。</p>
+<p>他盯得最紧的指标之一，是构建完成后还要等多久才能上线。这一项的数字全面往下走：</p>
+<p>- 中位数：4.24 秒降到 <strong>1.66 秒</strong>，降 61%
+- 平均值：7.27 秒降到 <strong>2.68 秒</strong>，降 63%
+- p95：20.37 秒降到 <strong>6.45 秒</strong>，降 68%
+- p99：42.47 秒降到 <strong>13.80 秒</strong>，降 68%</p>
+<p>涨这么多、涨这么快，通常会带来可用性和性能的下滑。Rauch 说 Vercel 遇到的情况正相反。他把功劳记在 @javivelasco 和其团队持续做的基础设施优化上。</p>
+<p>一部分收益来自正在进行的原生技术栈迁移，这次说的是 @golang。他还给了个判断：2027 年会是整个行业拥抱原生优化的一年，Vercel 手里还留着不少后招。</p>
+<h2>这组数怎么读</h2>
+<p>部署量翻 7 倍的同时，长尾等待降得比中位数还多，p95 和 p99 都降了 68%。用 Vercel 的团队可以拿自己的上线等待时间对一对这四个数。自己的 p99 还停在几十秒量级，问题多半出在自家构建和产物上，平台这一段已经不是瓶颈了。</p>
+<figure><img src="https://pbs.twimg.com/media/HaVyXLWbwAAxb-N.png?name=orig" alt="原帖配图" loading="lazy"><figcaption>原文附带一张配图；未核验其与具体段落的对应关系，不描述图片内容。</figcaption></figure>
+<p class="src">原文：<a href="https://x.com/rauchg/status/2136240031555858900">https://x.com/rauchg/status/2136240031555858900</a></p>
+<details><summary>英文原文（完整保留）</summary><p class="orig">This week we processed 7x the number of deployments as the same week last year. And that was fresh off Opus 4.5!<br><br>One of the metrics we (and I in particular) obsess about is how much it takes to &#x27;go live&#x27; after the build completes. The numbers went:<br><br>‣ Median: 4.24s → 1.66s (−61%)<br>‣ Average: 7.27s → 2.68s (−63%)<br>‣ p95: 20.37s → 6.45s (−68%)<br>‣ p99: 42.47s → 13.80s (−68%)<br><br>Growing this much, this fast usually comes with availability and performance degradation. Vercel experienced the opposite, thanks to @javivelasco and team&#x27;s relentless infrastructure optimization work.<br><br>Some of these wins are attributed to our ongoing migration to a native stack (@golang in this case). 2027 will be marked by the world embracing native optimization, and we have a lot more up our sleeves!</p></details>
+</article></body></html>

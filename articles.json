@@ -1,5 +1,26 @@
 [
  {
+  "id": "clement-delangue-open-source-pricing-power",
+  "title": "Delangue：没有开源竞争，前沿实验室定价权近乎无限，token 价翻倍也有人买",
+  "dek": "Fireside Alpha 12 月 24 日贴出一段访谈文字稿。Hugging Face 首席执行官 Clément Delangue 援引 OpenRouter 的研究说，开源 token 占了近八成用量，支出占比只有约三成，这正是 AI 便宜几个数量级的原因。",
+  "author": "Fireside Alpha",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "rauch-vercel-deployments-7x-go-live-faster",
+  "title": "Rauch：Vercel 本周部署量是去年同期 7 倍，上线等待中位数从 4.24 秒降到 1.66 秒",
+  "dek": "Guillermo Rauch 12 月 24 日公布 Vercel 的一周数据：部署量是去年同期的 7 倍，构建完成后到上线的等待时间却全面缩短，中位数降 61%，p99 降 68%。",
+  "author": "Guillermo Rauch",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "sama-federal-ai-agency-proposal",
+  "title": "奥特曼提议设联邦 AI 机构：只管少数前沿公司，能力上限要靠安全案例过关",
+  "dek": "Sam Altman 12 月 23 日发长帖，称模型在一些重要事情上已经比人聪明，联邦政府该拿出明确方向。他提议新设一个双重职责的联邦机构，一边防严重伤害，一边保住公众对技术和收益的广泛获取。",
+  "author": "Sam Altman",
+  "date": "2026-12-23"
+ },
+ {
   "id": "anthropic-claude-dark-matter-axion-search",
   "title": "Anthropic 客座帖：Ben Safdi 用 Claude 在理论、计算和实验设计里找轴子",
   "dek": "暗物质占了宇宙物质的大部分，人类还不知道它到底是什么。Anthropic 12 月 22 日发了一篇客座帖，Prof. Ben Safdi 讲他怎样用 Claude 寻找暗物质候选粒子轴子。",
