@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LeCun 谈 JEPA：表示只留可预测的信息，信息量本身没有客观量法</title><style>body{font-family:Georgia,"Songti SC",serif;max-width:720px;margin:0 auto;padding:24px 18px 60px;color:#1a1a1a;background:#fdfcf9;line-height:1.85}
+article{border-top:3px solid #111;padding-top:8px;margin-bottom:48px}h1{font-size:25px;line-height:1.4}h2{font-size:19px;margin-top:28px}
+.dek{color:#555}.meta{color:#888;font-size:13px}figure img{max-width:100%}figcaption{color:#888;font-size:12px}
+a{color:#0b5cad}.src a{word-break:break-all}.orig{color:#444;font-size:14px}.hd{color:#888;font-size:13px;letter-spacing:2px}
+.card{border-top:1px solid #ddd;padding:14px 0}.card h3{margin:4px 0;font-size:19px}.card p{margin:4px 0;color:#555}</style></head><body><p class="hd">海外长文 · 中文改写</p><article><h1>LeCun 谈 JEPA：表示只留可预测的信息，信息量本身没有客观量法</h1>
+<p class="dek">Yann LeCun 12 月 25 日发帖解释 JEPA 的取舍。表示要尽量保留观测信息，又只保留能预测的那部分，两个目标互相拉扯。他说信息含量没有客观度量，工程上只能做代理指标。</p>
+<p class="meta">Yann LeCun（@ylecun）· 原帖 2026-12-25T14:11:39+00:00 · 收录 2026-12-26T08:40:00+08:00</p>
+<p>Yann LeCun 12 月 25 日把 JEPA 的核心取舍说了一遍。JEPA 要在表示里尽量保留观测的信息，同时只保留能预测的那一部分。输入里预测不了的信息，留下来也没有用。</p>
+<h2>两个目标互相拉扯</h2>
+<p>JEPA 因此有两个方向相反的目标函数。一个要把表示层面的预测误差压小，另一个要把表示的信息含量抬高。</p>
+<p>麻烦出在后一个目标上。样本数量有限时，信息含量没有客观度量。说得更准一点，信息含量没有下界，而最大化它恰恰需要这个下界。</p>
+<h2>只能做代理指标</h2>
+<p>LeCun 说，剩下的办法是工程上做出好的信息含量代理指标。每个代理指标都要对底层分布做假设，也要对表示里各变量之间的依赖关系做假设。</p>
+<p>他把这件事定性为工程设计问题，没有完美解。深层学习架构怎么设计、飞机外形怎么定，在他看来都是同类问题。</p>
+<p>读者看 JEPA 方案时，可以先问一句它用的信息含量代理指标是什么，假设了什么分布。这一问答不上来，方案的好坏就很难比较。</p>
+
+<p class="src">原文：<a href="https://x.com/ylecun/status/2136464897282035908">https://x.com/ylecun/status/2136464897282035908</a></p>
+<details><summary>英文原文（完整保留）</summary><p class="orig">The whole point of JEPA is to find a trade-off between preserving as much information as possible about the observations in the representation while only preserving the part that is predictable. <br>If a part of the information in the input is unpredictable, it cannot be useful. <br><br>This is why JEPA has two objective functions working against each other: minimizing the prediction error at the representation level and maximizing the information content of the representation. <br><br>The issue is that there is no objective measure of information content from a finite number of samples. More precisely, there is no lower bound on that information content (which is what we would need to maximize it). <br><br>So we are reduced to engineering good proxies for information content, all of which require to make some assumption about the underlying distribution and the dependencies between variables in the representation. <br><br>It&#x27;s an engineering design problem for which there is no perfect solution.<br>The same way designing a deep learning architecture or an airplane configuration is a design problem for which there is no perfect solution.</p></details>
+</article></body></html>

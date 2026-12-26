@@ -1,5 +1,26 @@
 [
  {
+  "id": "johnrush-claude-vercel-to-cloudflare-migration",
+  "title": "John Rush 让 Claude 把站从 Vercel 迁到 Cloudflare：托管费每月 1100 美元降到 47 美元",
+  "dek": "John Rush 12 月 25 日自述完成一次迁移。他给 Claude 一段指令，要求端到端办完、只在需要密钥时找他。约 4 小时后迁移完成，他称托管费从每月 1100 美元降到 47 美元。",
+  "author": "John Rush",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "lecun-jepa-predictable-information-tradeoff",
+  "title": "LeCun 谈 JEPA：表示只留可预测的信息，信息量本身没有客观量法",
+  "dek": "Yann LeCun 12 月 25 日发帖解释 JEPA 的取舍。表示要尽量保留观测信息，又只保留能预测的那部分，两个目标互相拉扯。他说信息含量没有客观度量，工程上只能做代理指标。",
+  "author": "Yann LeCun",
+  "date": "2026-12-25"
+ },
+ {
+  "id": "mollick-eco-library-opus-5-6-rebuild",
+  "title": "Mollick 用 Opus 5.6 重做 Eco 图书馆：同一项目不到三个月换模型再来一遍",
+  "dek": "Ethan Mollick 12 月 25 日贴出翁贝托·埃科图书馆的可漫步版本。项目材料来自留存的图片、视频和记录。这次用的模型从 Fable 5 换成 Opus 5.6，间隔不到三个月。",
+  "author": "Ethan Mollick",
+  "date": "2026-12-25"
+ },
+ {
   "id": "clement-delangue-open-source-pricing-power",
   "title": "Delangue：没有开源竞争，前沿实验室定价权近乎无限，token 价翻倍也有人买",
   "dek": "Fireside Alpha 12 月 24 日贴出一段访谈文字稿。Hugging Face 首席执行官 Clément Delangue 援引 OpenRouter 的研究说，开源 token 占了近八成用量，支出占比只有约三成，这正是 AI 便宜几个数量级的原因。",
