@@ -1,5 +1,26 @@
 [
  {
+  "id": "mollick-humanities-social-sciences-ai-opportunity",
+  "title": "Mollick 反驳人文社科将被 AI 淘汰：麻烦早于 AI，机会也真实存在",
+  "dek": "Ethan Mollick 说，人文与社会科学在 AI 出现前已经遇到麻烦。他同时列了几条理由，认为 AI 可能让这些学科比以往更重要。",
+  "author": "Ethan Mollick",
+  "date": "2026-12-26"
+ },
+ {
+  "id": "mollick-josh-gans-ai-papers-frankenpaper",
+  "title": "Mollick 转述 Josh Gans 用 AI 写论文：AI 想面面俱到，审稿人却不想这样读",
+  "dek": "经济学家 Josh Gans 用 AI 写了许多论文。Ethan Mollick 指出，AI 呈现结果的方式和人类审稿人想读的东西之间存在错位。",
+  "author": "Ethan Mollick",
+  "date": "2026-12-26"
+ },
+ {
+  "id": "mollick-napoleon-waterloo-astra-sightlines",
+  "title": "Mollick 用 Astra 重建拿破仑在滑铁卢的视野：进攻前看不见普鲁士军",
+  "dek": "历史学家对拿破仑能否提前看见普鲁士军队意见不一。Ethan Mollick 让 Astra 重建了他的视野，结论分了两个时点。",
+  "author": "Ethan Mollick",
+  "date": "2026-12-27"
+ },
+ {
   "id": "johnrush-claude-vercel-to-cloudflare-migration",
   "title": "John Rush 让 Claude 把站从 Vercel 迁到 Cloudflare：托管费每月 1100 美元降到 47 美元",
   "dek": "John Rush 12 月 25 日自述完成一次迁移。他给 Claude 一段指令，要求端到端办完、只在需要密钥时找他。约 4 小时后迁移完成，他称托管费从每月 1100 美元降到 47 美元。",
