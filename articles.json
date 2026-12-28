@@ -1,5 +1,19 @@
 [
  {
+  "id": "levelsio-ephemeral-personal-software",
+  "title": "levelsio 说软件会变得转瞬即逝：说一句话，它就当场存在",
+  "dek": "levelsio 认为，软件正在脱离一个人做、许多人用的旧模式。它会被即时生成，只给提出需求的那个人用，寿命也很短。",
+  "author": "@levelsio",
+  "date": "2026-12-27"
+ },
+ {
+  "id": "levelsio-token-economics-sharing-ai-models",
+  "title": "levelsio 不愿白送 AI 做的模型：花的是 1000 美元 token，账就变了",
+  "dek": "有人请 levelsio 把 fly.pieter.com 2.0 的模型分享到新站。他说，模型由 AI 做出，他为此付了 1000 美元的 token，这让分享变成一笔经济账。",
+  "author": "@levelsio",
+  "date": "2026-12-26"
+ },
+ {
   "id": "mollick-humanities-social-sciences-ai-opportunity",
   "title": "Mollick 反驳人文社科将被 AI 淘汰：麻烦早于 AI，机会也真实存在",
   "dek": "Ethan Mollick 说，人文与社会科学在 AI 出现前已经遇到麻烦。他同时列了几条理由，认为 AI 可能让这些学科比以往更重要。",
