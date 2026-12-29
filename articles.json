@@ -1,5 +1,26 @@
 [
  {
+  "id": "levelsio-bending-spoons-lean-post-agi",
+  "title": "levelsio 看懂 Bending Spoons 了：买下有护城河的产品，再用小团队运营",
+  "dek": "levelsio 说，@luke10ferrari 和 @fedesimio 运营 Bending Spoons 的方式像独立开发者。人少，官僚环节少，修 bug 和加功能更快，利润率也推得很高。",
+  "author": "@levelsio",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "mollick-boards-auditors-own-ai-agents",
+  "title": "Mollick 说董事会和独立审计师终将要有自己的 AI 代理",
+  "dek": "Ethan Mollick 判断，董事会和独立审计师的法律职责迟早会要求他们配备自己的 AI 代理，代理能广泛访问公司全部数据。现在董事会少知道一些、靠管理层报告，反而有法律上的好处。",
+  "author": "Ethan Mollick",
+  "date": "2026-12-28"
+ },
+ {
+  "id": "pradyumna-nielsen-textbooks-complicity",
+  "title": "Pradyumna 回应 Nielsen 下架书的做法：连带责任的标准站不住",
+  "dek": "Pradyumna 写了一篇博客回应 Michael Nielsen 下架书的做法。他说，Nielsen 依赖的连带责任概念本身有缺陷，这种抗议方式还会把一种处理基础知识的非自由主义规范变成正当做法。",
+  "author": "Pradyumna",
+  "date": "2026-12-27"
+ },
+ {
   "id": "levelsio-ephemeral-personal-software",
   "title": "levelsio 说软件会变得转瞬即逝：说一句话，它就当场存在",
   "dek": "levelsio 认为，软件正在脱离一个人做、许多人用的旧模式。它会被即时生成，只给提出需求的那个人用，寿命也很短。",
