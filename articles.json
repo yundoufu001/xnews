@@ -1,5 +1,26 @@
 [
  {
+  "id": "levelsio-thailand-four-years-instant-services",
+  "title": "levelsio 时隔 4 年回泰国，说即时服务比以前更好了",
+  "dek": "levelsio 时隔 4 年回到泰国，称当地 5 到 10 分钟送达、上门维修和精品咖啡等日常服务比以前更好，医疗等待也以小时计。他同时指出交通仍是曼谷等地最大的问题。",
+  "author": "@levelsio",
+  "date": "2026-12-29"
+ },
+ {
+  "id": "mollick-large-account-comments-bots-pangram",
+  "title": "Mollick 说大号评论区几乎全是机器人，真人已被淹没",
+  "dek": "Ethan Mollick 说，像他这样的大号，评论区值得一读的日子接近结束了。他把典型帖子下几百条评论放进 Pangram 检测，结果几乎全是机器人。",
+  "author": "Ethan Mollick",
+  "date": "2026-12-29"
+ },
+ {
+  "id": "rauchg-ai-feats-expert-engineers",
+  "title": "Rauch 说令人惊艳的 AI 成果几乎都出自资深工程师",
+  "dek": "Guillermo Rauch 回顾自己心里那份 AI 成果清单，判断背后的人百分之百是日夜琢磨软件的资深工程师。游戏可能是例外，非专家往往卡在性能和产品易用性这最后一公里。",
+  "author": "Guillermo Rauch",
+  "date": "2026-12-29"
+ },
+ {
   "id": "levelsio-bending-spoons-lean-post-agi",
   "title": "levelsio 看懂 Bending Spoons 了：买下有护城河的产品，再用小团队运营",
   "dek": "levelsio 说，@luke10ferrari 和 @fedesimio 运营 Bending Spoons 的方式像独立开发者。人少，官僚环节少，修 bug 和加功能更快，利润率也推得很高。",
