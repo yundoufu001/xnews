@@ -1,5 +1,26 @@
 [
  {
+  "id": "dario-amodei-security-top-priority",
+  "title": "阿莫代说 Anthropic 新年把安全放在第一位",
+  "dek": "Dario Amodei 说 Anthropic 过去几个月已经把一部分最强的模型能力研究人员转去做安全，1 月还要继续加码。本周的攻击没有攻破他们，但他承认这里面有运气成分，安全还得再强很多。",
+  "author": "Dario Amodei",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "mollick-lean-gorilla-proof-claude",
+  "title": "Mollick 用 Claude 把大猩猩的证明形式化进了 Lean",
+  "dek": "Ethan Mollick 说他已经用 Claude 把那个大猩猩问题在 Lean 里形式化了，完整证明 1040 行。真实大猩猩做不到，力气大到不可能的大猩猩得有约 26 公里高。",
+  "author": "Ethan Mollick",
+  "date": "2026-12-29"
+ },
+ {
+  "id": "rauchg-gentoo-era-personal-computing",
+  "title": "Rauch 说个人电脑正进入一个 Gentoo 式的时代",
+  "dek": "Guillermo Rauch 二十多年前用过 Gentoo，靠 Portage 把所有软件从源码编译。他判断个人电脑正在走向同一种形态，区别是这次编译、加固和验证的活由编码智能体来干。",
+  "author": "Guillermo Rauch",
+  "date": "2026-12-30"
+ },
+ {
   "id": "levelsio-thailand-four-years-instant-services",
   "title": "levelsio 时隔 4 年回泰国，说即时服务比以前更好了",
   "dek": "levelsio 时隔 4 年回到泰国，称当地 5 到 10 分钟送达、上门维修和精品咖啡等日常服务比以前更好，医疗等待也以小时计。他同时指出交通仍是曼谷等地最大的问题。",

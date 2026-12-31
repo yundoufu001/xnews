@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mollick 用 Claude 把大猩猩的证明形式化进了 Lean</title><style>body{font-family:Georgia,"Songti SC",serif;max-width:720px;margin:0 auto;padding:24px 18px 60px;color:#1a1a1a;background:#fdfcf9;line-height:1.85}
+article{border-top:3px solid #111;padding-top:8px;margin-bottom:48px}h1{font-size:25px;line-height:1.4}h2{font-size:19px;margin-top:28px}
+.dek{color:#555}.meta{color:#888;font-size:13px}figure img{max-width:100%}figcaption{color:#888;font-size:12px}
+a{color:#0b5cad}.src a{word-break:break-all}.orig{color:#444;font-size:14px}.hd{color:#888;font-size:13px;letter-spacing:2px}
+.card{border-top:1px solid #ddd;padding:14px 0}.card h3{margin:4px 0;font-size:19px}.card p{margin:4px 0;color:#555}</style></head><body><p class="hd">海外长文 · 中文改写</p><article><h1>Mollick 用 Claude 把大猩猩的证明形式化进了 Lean</h1>
+<p class="dek">Ethan Mollick 说他已经用 Claude 把那个大猩猩问题在 Lean 里形式化了，完整证明 1040 行。真实大猩猩做不到，力气大到不可能的大猩猩得有约 26 公里高。</p>
+<p class="meta">Ethan Mollick（@emollick）· 原帖 2026-12-29T23:29:10+00:00 · 收录 2026-12-31T08:35:00+08:00</p>
+<p>Ethan Mollick 开头先开了个玩笑，说 AI 今天好像也把数论解决了，不过大猩猩那件事还是更重要。他说自己已经用 Claude 把它在 Lean 里形式化了。</p>
+<p>完整证明有 <strong>1040 行</strong>，他只把几条主要定理贴了出来。第一条说，真实的大猩猩做不到这件事，哪怕它有 76.8 公里高。再高下去，它的手本来就已经伸进太空了。</p>
+<p>第二条换成一只力气大到不可能的大猩猩。它需要约 <strong>26 公里</strong>高，精确到公里。定理给的界是，身高不超过 25.5 公里就够不到太空，达到 26.5 公里就能到。</p>
+<p>第三条把出发点放回地面。哪怕是一辆车头朝前飞的车，初速也得超过 <strong>16.9 km/s</strong>。最后一条是算账，Bing 给出的能量数字小了 1000 倍，定理 `bing_energy` 把这笔账写成了等式。</p>
+<p>读者遇到这种看似胡闹的问题时，可以学他这一步，先把问题写成能验证的形式。答案对不对不靠嘴上争，1040 行证明摆在那里，谁都能查。</p>
+
+<p class="src">原文：<a href="https://x.com/emollick/status/2138054752143638907">https://x.com/emollick/status/2138054752143638907</a></p>
+<details><summary>英文原文（完整保留）</summary><p class="orig">I guess AI also solved number theory today but the ape thing is still a bigger deal. I have now formalized it in Lean with Claude.<br><br>The full proof is 1,040 lines, so I&#x27;ve pasted the headline theorems below<br><br>A real gorilla can&#x27;t do it (up to 76.8 km tall; beyond that his hand is already in space)<br>theorem real_gorilla_any_size {M m w μ H : ℝ} (hM : 0 &lt; M) (hm : 0 ≤ m) (hμ : 0 &lt; μ)<br>    (best_arm : 2 * w / μ ≤ 47.3 ^ 2) (hH : H ≤ 76800) {T : ℝ} (F : Flight T)<br>    (budget : (m + μ * M) * F.v 0 ^ 2 / 2 ≤ w * M) (hz : F.z 0 = release H) :<br>    ¬ F.Reaches space := ...<br><br>An impossibly strong one needs to be 26 km tall, to the nearest kilometre<br>theorem gorilla_answer {A : Atmosphere} (hA : A.IsUSStandard) {H T : ℝ} (hH : 0 &lt; H)<br>    (hT : 1000 ≤ T) (F : Flight T) (hF : F.DragIn A tumbling) (hz : F.z 0 = release H)<br>    (hv : F.v 0 = apeSpeed H) :<br>    (H ≤ 25500 → ¬ F.Reaches space) ∧ (26500 ≤ H → F.Reaches space) := ...<br><br>From the ground, even a nose-first car needs over 16.9 km/s<br>theorem sea_level {A : Atmosphere} (hA : A.IsUSStandard) {T : ℝ} (F : Flight T)<br>    (hF : F.DragIn A noseFirst) (hz : F.z 0 = 0) (h : F.Reaches space) : 16900 &lt; F.v 0 := ...<br>Bing&#x27;s energy figure was 1,000 times too small<br>theorem bing_energy : (1500 * 11000 ^ 2 / 2 : ℝ) = 1000 * (90.75 * 10 ^ 6) := by norm_num</p></details>
+</article></body></html>
