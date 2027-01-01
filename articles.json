@@ -1,5 +1,26 @@
 [
  {
+  "id": "afonsolfm-hacked-ai-steals-api-keys",
+  "title": "Afonso Matos 说他们的服务器被一套 AI 系统攻陷，密钥被拿去打下一台",
+  "dek": "旧 CMS 的开放接口成了入口，攻击者拿到 root 和一把能通到整个 GitHub 账号的 SSH 密钥，不到一小时波及 7 个仓库，偷走 LLM API 密钥继续攻击其他服务器。",
+  "author": "Afonso Matos",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "edfrenkel-wrong-about-llms-math-16-months",
+  "title": "Edward Frenkel 承认看错了大模型，16 个月进展远超他的预料",
+  "dek": "Frenkel 说数学研究已经进入新时代，新的证明仍需要人去消化理解。他回头看 2025 年 8 月的旧帖，承认整体判断错了，16 个月的进展他完全没有料到。",
+  "author": "Edward Frenkel",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "kevinnbass-four-donors-83-democrats-830k",
+  "title": "Kevin Bass 追问四个人给同一批 83 名民主党人捐 83 万美元，名单从哪来",
+  "dek": "四个人四天里给同一批 83 名民主党人捐了 83 万美元，其中一人在 Anthropic 工作。钱经 Sara Jacobs 的 PAC 转出，三天后她公布了 AI 安全法案大纲。Bass 查遍报告，仍不知道名单是谁列的。",
+  "author": "Kevin Bass",
+  "date": "2026-12-30"
+ },
+ {
   "id": "dario-amodei-security-top-priority",
   "title": "阿莫代说 Anthropic 新年把安全放在第一位",
   "dek": "Dario Amodei 说 Anthropic 过去几个月已经把一部分最强的模型能力研究人员转去做安全，1 月还要继续加码。本周的攻击没有攻破他们，但他承认这里面有运气成分，安全还得再强很多。",
