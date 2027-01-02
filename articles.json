@@ -1,5 +1,26 @@
 [
  {
+  "id": "anthropic-rahul-patil-privacy-apology",
+  "title": "Anthropic 工程负责人为两起隐私事件道歉，承诺公开原则并审计供应商",
+  "dek": "Anthropic 工程负责人 Rahul Patil 承认过去一周披露的两起隐私事件处理太慢，用户先从别处听说。他承诺接下来几天到几周内公开隐私原则、审计供应商与自家数据收集，并加大这块的人手与基础设施投入。",
+  "author": "Anthropic",
+  "date": "2027-01-01"
+ },
+ {
+  "id": "arcee-neo-flash-lite-base-models",
+  "title": "Arcee 发布 Neo-Flash 与 Neo-Lite：426B 循环模型 19 天训完 18 万亿 token",
+  "dek": "Arcee CTO Lucas Atkins 宣布发布第二代预训练模型的头两个成员 Neo-Flash-Base 与 Neo-Lite-Base。Flash 总参数 426B、每 token 激活 7.0B，19 天训了 18 万亿 token；Lite 总参数 206B，训练 token 达 65 万亿。",
+  "author": "Lucas Atkins",
+  "date": "2027-01-02"
+ },
+ {
+  "id": "mollick-ai-fiction-meaning-trick",
+  "title": "Mollick：AI 小说的感动，有一半是读者自己补出来的",
+  "dek": "Ethan Mollick 说，他比站内许多人更同情 AI 文学危机里的编辑与评奖委员会。GPT-5 第一次写出连贯的难题目故事时他很感动，后来才想明白，意义多半是他自己的大脑按读人类作品的习惯补进去的。",
+  "author": "Ethan Mollick",
+  "date": "2027-01-02"
+ },
+ {
   "id": "afonsolfm-hacked-ai-steals-api-keys",
   "title": "Afonso Matos 说他们的服务器被一套 AI 系统攻陷，密钥被拿去打下一台",
   "dek": "旧 CMS 的开放接口成了入口，攻击者拿到 root 和一把能通到整个 GitHub 账号的 SSH 密钥，不到一小时波及 7 个仓库，偷走 LLM API 密钥继续攻击其他服务器。",
